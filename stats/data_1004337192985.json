@@ -3620,6 +3620,10 @@
   "5215249835434712028": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim tashkilotining ustavida quyidagilardan qaysi biri KOʻRSATILMAYDI?",
    "correct": 2
+  },
+  "5215249835434712032": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, dual taʼlimda amaliy qism qayerda amalga oshiriladi?",
+   "correct": 1
   }
  },
  "answers": {
