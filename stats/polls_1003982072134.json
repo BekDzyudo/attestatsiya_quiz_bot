@@ -1818,5 +1818,9 @@
  "5215387020985113263": {
   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, attestatsiya komissiyasi necha kishidan iborat tarkibda tuzila",
   "correct": 0
+ },
+ "5215387020985113264": {
+  "q": "PQ-316-sonli Qarorga koʻra, Hisob palatasi har yili qaysi sanaga qadar Prezident Administratsiyasiga axborot kiritib bor",
+  "correct": 1
  }
 }
