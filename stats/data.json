@@ -6704,6 +6704,10 @@
   "5215387020985113326": {
    "q": "PQ-316-sonli Qarorga koʻra, maxsus fan oʻqituvchilarining malaka oshirish rejasini kim tasdiqlaydi?",
    "correct": 1
+  },
+  "5215387020985113330": {
+   "q": "PF-190-son Farmonga nechta ilova mavjud?",
+   "correct": 0
   }
  },
  "answers": {
