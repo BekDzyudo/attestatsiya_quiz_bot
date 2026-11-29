@@ -1758,5 +1758,9 @@
  "5212953861882388839": {
   "q": "PF-190-sonli Farmoniga koʻra, kasbiy taʼlim tizimini muvofiqlashtirish yoʻnalishida Agentlik birinchi vazifa sifatida ni",
   "correct": 2
+ },
+ "5212953861882388841": {
+  "q": "Kasbiy taʼlim tashkilotidagi yakuniy davlat attestatsiyasi jadvali kimning buyrugʻi bilan tasdiqlanadi?",
+  "correct": 0
  }
 }
