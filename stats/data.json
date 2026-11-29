@@ -6736,6 +6736,10 @@
   "5215387020985113348": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, davlat taʼlim muassasalarining operativ boshqaruvida boʻlgan binolar, inshootlar, oʻ",
    "correct": 0
+  },
+  "5215387020985113352": {
+   "q": ".msg ushbu fayl kengaytmasi qaysi dasturga tegishli?",
+   "correct": 2
   }
  },
  "answers": {
