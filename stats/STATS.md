@@ -1,4 +1,4 @@
-# Quiz statistikasi (2026-11-29 20:10, Toshkent)
+# Quiz statistikasi (2026-11-29 20:20, Toshkent)
 
 Hisobga olingan quizlar: 1703, ishtirokchilar: 13
 
@@ -8,7 +8,7 @@ Hisobga olingan quizlar: 1703, ishtirokchilar: 13
 | 2 | Samariddin (@Samar_0208) | 1053 | 351 | 1404 | 75% |
 | 3 | Shohbek Jalilov (@bekdzyudo) | 991 | 188 | 1179 | 84% |
 | 4 | O'ktambek Umbarov (@uktambek_umbarov) | 969 | 246 | 1215 | 80% |
-| 5 | Doniyor Abdujalilov (@doniyorjonabdujalilov) | 859 | 366 | 1225 | 70% |
+| 5 | Doniyor Abdujalilov (@doniyorjonabdujalilov) | 867 | 367 | 1234 | 70% |
 | 6 | MK | 614 | 614 | 1228 | 50% |
 | 7 | Bobirbek (@siddiqovbobirbek) | 563 | 283 | 846 | 67% |
 | 8 | Defcomp (@Defcomputec) | 525 | 286 | 811 | 65% |
