@@ -1862,5 +1862,9 @@
  "5215387020985113288": {
   "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kreditning imtiyozli davri qancha yil?",
   "correct": 1
+ },
+ "5215387020985113293": {
+  "q": "PQ-316-sonli Qarorga koʻra, kasbiy taʼlim tizimida dual taʼlim ulushini necha foizga yetkazish maqsad qilingan?",
+  "correct": 1
  }
 }
