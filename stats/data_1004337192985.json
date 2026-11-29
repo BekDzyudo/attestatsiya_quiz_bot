@@ -1,5 +1,5 @@
 {
- "offset": 33197375,
+ "offset": 33197379,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3548,6 +3548,10 @@
   "5215249835434711957": {
    "q": "PF-190-son Farmonga koʻra, Kasbiy taʼlimni rivojlantirish hududiy tadbirkorlar kengashlari kimlar raisligida tashkil eti",
    "correct": 3
+  },
+  "5215249835434711960": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra «kadrlarni qayta tayyorlash» va «malaka oshirish» tushunchalari oʻrtasidagi farqni to",
+   "correct": 2
   }
  },
  "answers": {
@@ -46036,7 +46040,9 @@
   "5215249835434711956:8813373496": 0,
   "5215249835434711957:8813373496": 3,
   "5211020980570297949:108193844": 1,
-  "5213272780383982807:989514053": 2
+  "5213272780383982807:989514053": 2,
+  "5211020980570297959:108193844": 0,
+  "5215249835434711908:989514053": 0
  },
  "users": {
   "672629750": {
