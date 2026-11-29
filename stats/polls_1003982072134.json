@@ -1874,5 +1874,9 @@
  "5215387020985113298": {
   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, masofaviy taʼlimni tashkil etish tartibini qaysi organ belgilaydi?",
   "correct": 0
+ },
+ "5215387020985113306": {
+  "q": "PQ-316-sonli Qarorga koʻra, texnikumlarda bir nafar ishlab chiqarish taʼlimi ustasiga eng koʻpi bilan necha nafar oʻquvc",
+  "correct": 1
  }
 }
