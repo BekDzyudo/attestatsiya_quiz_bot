@@ -1,5 +1,5 @@
 {
- "offset": 33197909,
+ "offset": 33197910,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3571,6 +3571,10 @@
   },
   "5215249835434711983": {
    "q": "Yakuniy davlat attestatsiyasidagi koʻrgazmali-amaliy imtihonlar shartlari va baholash mezonlarini kim ishlab chiqadi va ",
+   "correct": 1
+  },
+  "5215249835434711986": {
+   "q": "PQ-316-sonli Qarorga koʻra, davlat xaridlarida texnikum ishlab chiqargan mahsulotlarga nisbatan necha foiz miqdorida pre",
    "correct": 1
   }
  },
@@ -46377,7 +46381,8 @@
   "5215249835434711983:1612104094": 1,
   "5195207993318185347:188516795": 3,
   "5195207993318185348:188516795": 2,
-  "5195207993318185349:188516795": 1
+  "5195207993318185349:188516795": 1,
+  "5195207993318185351:188516795": 1
  },
  "users": {
   "672629750": {

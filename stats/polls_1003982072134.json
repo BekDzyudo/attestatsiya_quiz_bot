@@ -1870,5 +1870,9 @@
  "5215387020985113295": {
   "q": "Yakuniy davlat attestatsiyasining komissiya raisligiga bitta shaxs ketma-ket bir kasbiy taʼlim tashkilotida tegishli kas",
   "correct": 2
+ },
+ "5215387020985113298": {
+  "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, masofaviy taʼlimni tashkil etish tartibini qaysi organ belgilaydi?",
+  "correct": 0
  }
 }
