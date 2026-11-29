@@ -1,5 +1,5 @@
 {
- "offset": 33200675,
+ "offset": 33200679,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3692,6 +3692,10 @@
   "5215249835434712230": {
    "q": "Yakuniy davlat attestatsiyasida oʻrta va oʻrta maxsus kasbiy taʼlim boʻyicha davlat imtihoni qaysi fanlardan test shakli",
    "correct": 0
+  },
+  "5215249835434712233": {
+   "q": "PQ-316-sonli Qarorga koʻra, qaror ijrosini nazorat qilish boʻyicha Hisob palatasi qaysi organ bilan birgalikda ish olib ",
+   "correct": 2
   }
  },
  "answers": {
@@ -48042,7 +48046,9 @@
   "5215249835434712044:6671734410": 3,
   "5211020980570297949:386634593": 0,
   "5215249835434712048:6671734410": 1,
-  "5215249835434712036:6564730738": 1
+  "5215249835434712036:6564730738": 1,
+  "5211020980570297959:386634593": 0,
+  "5215249835434712053:6671734410": 3
  },
  "users": {
   "672629750": {
