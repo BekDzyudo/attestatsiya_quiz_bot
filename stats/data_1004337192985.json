@@ -1,5 +1,5 @@
 {
- "offset": 33201974,
+ "offset": 33201976,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3732,6 +3732,10 @@
   "5217501635248397010": {
    "q": "PQ-316-sonli Qarorga koʻra, 1:20 normativi 2026/2027 oʻquv yilida nechta texnikumda joriy etiladi?",
    "correct": 3
+  },
+  "5217501635248397020": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirish uchun belgilangan muddatlarda sertifikatga ega",
+   "correct": 2
   }
  },
  "answers": {
@@ -48861,7 +48865,8 @@
   "5217501635248396963:640024586": 0,
   "5215249835434712239:1152193055": 2,
   "5217501635248397010:64221163": 2,
-  "5215249835434712243:640024586": 1
+  "5215249835434712243:640024586": 1,
+  "5215249835434712235:1152193055": 1
  },
  "users": {
   "672629750": {
