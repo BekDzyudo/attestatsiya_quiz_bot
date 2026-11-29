@@ -6740,6 +6740,10 @@
   "5215387020985113352": {
    "q": ".msg ushbu fayl kengaytmasi qaysi dasturga tegishli?",
    "correct": 2
+  },
+  "5215387020985113355": {
+   "q": "Yakuniy davlat attestatsiyasida «2» (qoniqarsiz) baho olgan bitiruvchining qayta topshirish jarayoni asosiy attestatsiya",
+   "correct": 3
   }
  },
  "answers": {
