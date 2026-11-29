@@ -6644,6 +6644,10 @@
   "5215387020985113268": {
    "q": "PQ-316-sonli Qarorga koʻra, xorijda malaka oshirish va stajirovka oʻtash dasturlarida ishtirok etgan pedagoglar sonini n",
    "correct": 3
+  },
+  "5215387020985113270": {
+   "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlim agentligi tizimida nechta ilgʻor kasbiy mahorat texnikumi tashkil etiladi?",
+   "correct": 1
   }
  },
  "answers": {
@@ -17519,7 +17523,8 @@
   "5215387020985113260:6009117194": 3,
   "5206269874862562926:125126380": 0,
   "5206269874862562931:125126380": 0,
-  "5206269874862562940:125126380": 0
+  "5206269874862562940:125126380": 0,
+  "5206269874862562941:125126380": 1
  },
  "users": {
   "1007925524": {
