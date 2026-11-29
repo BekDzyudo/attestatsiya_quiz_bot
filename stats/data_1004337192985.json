@@ -1,5 +1,5 @@
 {
- "offset": 33199897,
+ "offset": 33199901,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3667,6 +3667,10 @@
   },
   "5215249835434712109": {
    "q": "Yakuniy davlat attestatsiyasida test topshiriqlari toʻgʻri bajarilganligining necha foizidan past koʻrsatkichi uchun «2»",
+   "correct": 3
+  },
+  "5215249835434712163": {
+   "q": "PF-190-sonli Farmonga koʻra, davlat organlari va tashkilotlari kasbga oʻqitish buyurtmalarini qayerga joylashtirish huqu",
    "correct": 3
   }
  },
@@ -47588,7 +47592,9 @@
   "5215249835434712048:125126380": 1,
   "5206516109632608018:386634593": 0,
   "5211020980570297913:672629750": 0,
-  "5215249835434712053:125126380": 3
+  "5215249835434712053:125126380": 3,
+  "5206516109632608026:386634593": 1,
+  "5215249835434712067:125126380": 1
  },
  "users": {
   "672629750": {
