@@ -1,5 +1,5 @@
 {
- "offset": 33201745,
+ "offset": 33201747,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3720,6 +3720,10 @@
   "5217501635248396972": {
    "q": "PF-190-sonli Farmonga koʻra, diplom (malaka sertifikati)ga ega xodimlarni ishga qabul qilish tizimi qaysi klassifikator ",
    "correct": 3
+  },
+  "5217501635248396983": {
+   "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari taʼlim xizmatlari narxini nimaga asoslanib belgilaydi?",
+   "correct": 1
   }
  },
  "answers": {
@@ -48709,7 +48713,8 @@
   "5197628482267387354:188516795": 2,
   "5190855744043358766:6009117194": 2,
   "5197628482267387355:188516795": 3,
-  "5197628482267387356:188516795": 2
+  "5197628482267387356:188516795": 2,
+  "5197628482267387359:188516795": 3
  },
  "users": {
   "672629750": {
