@@ -1906,5 +1906,9 @@
  "5215387020985113336": {
   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, dual taʼlimda amaliy qism qayerda amalga oshiriladi?",
   "correct": 2
+ },
+ "5215387020985113340": {
+  "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kreditning muddati qancha yil?",
+  "correct": 3
  }
 }
