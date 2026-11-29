@@ -1,5 +1,5 @@
 {
- "offset": 33202135,
+ "offset": 33202138,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3736,6 +3736,10 @@
   "5217501635248397020": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirish uchun belgilangan muddatlarda sertifikatga ega",
    "correct": 2
+  },
+  "5217501635248397025": {
+   "q": "Yakuniy davlat attestatsiyasining komissiya raisligiga bitta shaxs ketma-ket bir kasbiy taʼlim tashkilotida tegishli kas",
+   "correct": 1
   }
  },
  "answers": {
@@ -48970,7 +48974,9 @@
   "5217501635248397010:301905367": 3,
   "5215249835434712242:418731158": 0,
   "5217501635248397020:301905367": 2,
-  "5215249835434712053:108193844": 0
+  "5215249835434712053:108193844": 0,
+  "5190855744043358783:6009117194": 0,
+  "5215249835434712243:418731158": 1
  },
  "users": {
   "672629750": {
