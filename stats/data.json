@@ -6672,6 +6672,10 @@
   "5215387020985113284": {
    "q": "Kasbiy taʼlim tashkilotlaridagi yakuniy davlat attestatsiyasida boshlangʻich kasbiy taʼlim boʻyicha davlat imtihoni qays",
    "correct": 0
+  },
+  "5215387020985113288": {
+   "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kreditning imtiyozli davri qancha yil?",
+   "correct": 1
   }
  },
  "answers": {
