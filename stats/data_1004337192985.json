@@ -3616,6 +3616,10 @@
   "5215249835434712025": {
    "q": "PQ-316-sonli Qarorga koʻra, kasbiy taʼlim tizimida dual taʼlim ulushini necha foizga yetkazish maqsad qilingan?",
    "correct": 3
+  },
+  "5215249835434712028": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim tashkilotining ustavida quyidagilardan qaysi biri KOʻRSATILMAYDI?",
+   "correct": 2
   }
  },
  "answers": {
