@@ -1,5 +1,5 @@
 {
- "offset": 33213146,
+ "offset": 33213150,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4052,6 +4052,10 @@
   "5219753435062081646": {
    "q": "PQ-316 sonli Qarorga koʻra, texnikumlar maxsus fan oʻqituvchilarining malakasi qayerda oshiriladi?",
    "correct": 0
+  },
+  "5219753435062081647": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Xorijiy davlatda olingan taʼlim toʻgʻrisidagi hujjat qaysi sanadan keyin olingan bo",
+   "correct": 3
   }
  },
  "answers": {
@@ -55413,7 +55417,9 @@
   "5219753435062081646:1612104094": 1,
   "5219753435062081597:951585221": 2,
   "5219753435062081604:2057764615": 2,
-  "5219753435062081597:2057764615": 2
+  "5219753435062081597:2057764615": 2,
+  "5219753435062081594:2057764615": 3,
+  "5219753435062081593:2057764615": 0
  },
  "users": {
   "672629750": {
