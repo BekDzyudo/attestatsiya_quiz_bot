@@ -2362,5 +2362,9 @@
  "5219753435062081648": {
   "q": "PQ-316-sonli Qarorga koʻra, davlat organlariga texnikumlarni qaysi tadbirlarga jalb qilish taqiqlangan?",
   "correct": 0
+ },
+ "5219753435062081649": {
+  "q": "PQ-316-sonli Qarorga koʻra, texnikumlarda bir nafar ishlab chiqarish taʼlimi ustasiga eng koʻpi bilan necha nafar oʻquvc",
+  "correct": 1
  }
 }
