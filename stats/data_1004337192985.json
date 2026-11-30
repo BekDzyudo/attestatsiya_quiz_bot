@@ -1,5 +1,5 @@
 {
- "offset": 33204780,
+ "offset": 33204782,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3780,6 +3780,10 @@
   "5217501635248397104": {
    "q": "Yakuniy davlat attestatsiyasida Oʻzbekiston tarixi fanidan davlat imtihonini qaysi oʻqituvchilar oʻtkaza oladi?",
    "correct": 0
+  },
+  "5217501635248397106": {
+   "q": "PQ-316-sonli Qarorga koʻra, texnikumlarni saqlash xarajatlari qachondan boshlab Davlat byudjeti va toʻlov-kontrakt hisob",
+   "correct": 2
   }
  },
  "answers": {
@@ -50416,7 +50420,8 @@
   "5217501635248397104:361217538": 0,
   "5213272780383982589:8509657328": 3,
   "5213272780383982592:8509657328": 2,
-  "5199880282081073971:188516795": 3
+  "5199880282081073971:188516795": 3,
+  "5199880282081073984:188516795": 2
  },
  "users": {
   "672629750": {

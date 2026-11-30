@@ -2082,5 +2082,9 @@
  "5217501635248397104": {
   "q": "Yakuniy davlat attestatsiyasida Oʻzbekiston tarixi fanidan davlat imtihonini qaysi oʻqituvchilar oʻtkaza oladi?",
   "correct": 0
+ },
+ "5217501635248397106": {
+  "q": "PQ-316-sonli Qarorga koʻra, texnikumlarni saqlash xarajatlari qachondan boshlab Davlat byudjeti va toʻlov-kontrakt hisob",
+  "correct": 2
  }
 }
