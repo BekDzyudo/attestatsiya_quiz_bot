@@ -1,10 +1,10 @@
-# Quiz statistikasi (2026-11-30 17:40, Toshkent)
+# Quiz statistikasi (2026-11-30 17:50, Toshkent)
 
 Hisobga olingan quizlar: 1772, ishtirokchilar: 13
 
 | # | Ishtirokchi | To'g'ri | Noto'g'ri | Jami | Natija |
 |---|---|---|---|---|---|
-| 1 | Şoxbozbek Tuxtasinov (@shohboz3dx) | 1113 | 201 | 1314 | 85% |
+| 1 | Şoxbozbek Tuxtasinov (@shohboz3dx) | 1117 | 201 | 1318 | 85% |
 | 2 | Samariddin (@Samar_0208) | 1053 | 351 | 1404 | 75% |
 | 3 | Shohbek Jalilov (@bekdzyudo) | 991 | 188 | 1179 | 84% |
 | 4 | O'ktambek Umbarov (@uktambek_umbarov) | 969 | 246 | 1215 | 80% |
