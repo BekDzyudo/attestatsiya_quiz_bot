@@ -2222,5 +2222,9 @@
  "5219753435062081514": {
   "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumlari boshqa texnikumlar uchun nima vazifasini bajaradi?",
   "correct": 1
+ },
+ "5219753435062081516": {
+  "q": "PQ-316-sonli Qarorga koʻra, maxsus fan oʻqituvchilarining malaka oshirish rejasini kim tasdiqlaydi?",
+  "correct": 0
  }
 }

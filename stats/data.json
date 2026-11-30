@@ -7032,6 +7032,10 @@
   "5217638820798797990": {
    "q": "Axborotni saqlash qurilmalariga nimalar kiradi?",
    "correct": 1
+  },
+  "5217638820798797999": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar xalqaro va qoʻshma taʼlim dasturlari joriy etilgan texnikumlar sonini necht",
+   "correct": 0
   }
  },
  "answers": {
