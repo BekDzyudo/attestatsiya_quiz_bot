@@ -1,5 +1,5 @@
 {
- "offset": 33212433,
+ "offset": 33212435,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3996,6 +3996,10 @@
   "5219753435062081594": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Quyidagilardan qaysi biri taʼlim oluvchilarning majburiyatlari jumlasiga KIRMAYDI?",
    "correct": 3
+  },
+  "5219753435062081597": {
+   "q": "Kasbiy taʼlim tashkilotlaridagi yakuniy davlat attestatsiyasida boshlangʻich kasbiy taʼlim boʻyicha davlat imtihoni qays",
+   "correct": 2
   }
  },
  "answers": {
@@ -54926,7 +54930,8 @@
   "5219753435062081589:242915445": 1,
   "5219753435062081593:242915445": 0,
   "5219753435062081584:5945557949": 3,
-  "5219753435062081594:242915445": 3
+  "5219753435062081594:242915445": 3,
+  "5219753435062081589:5945557949": 1
  },
  "users": {
   "672629750": {
