@@ -2322,5 +2322,9 @@
  "5217638820798798091": {
   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Quyidagilardan qaysi biri «Taʼlim sohasidagi asosiy prinsiplar» jumlasiga kirmaydi?",
   "correct": 0
+ },
+ "5217638820798798093": {
+  "q": "Zoom qanday dastur hisoblanadi?",
+  "correct": 1
  }
 }
