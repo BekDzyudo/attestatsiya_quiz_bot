@@ -1,5 +1,5 @@
 {
- "offset": 33211706,
+ "offset": 33211708,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3971,6 +3971,10 @@
   },
   "5219753435062081573": {
    "q": "PQ-316-sonli Qarorga koʻra, texnikumlar milliy reytingini kim yuritadi?",
+   "correct": 2
+  },
+  "5219753435062081577": {
+   "q": "PF-190-son Farmonga nechta ilova mavjud?",
    "correct": 2
   }
  },
@@ -54497,7 +54501,8 @@
   "5219753435062081573:1189950815": 2,
   "5219753435062081573:64221163": 2,
   "5219753435062081573:242915445": 2,
-  "5219753435062081573:108193844": 2
+  "5219753435062081573:108193844": 2,
+  "5213272780383982639:1929682890": 3
  },
  "users": {
   "672629750": {
