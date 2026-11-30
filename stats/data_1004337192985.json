@@ -1,5 +1,5 @@
 {
- "offset": 33212083,
+ "offset": 33212084,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3980,6 +3980,10 @@
   "5219753435062081579": {
    "q": "Yakuniy davlat attestatsiyasida koʻrgazmali-amaliy imtihon natijalari boʻyicha komissiya tomonidan qanday hujjat rasmiyl",
    "correct": 0
+  },
+  "5219753435062081584": {
+   "q": "PQ-316-sonli Qarorga koʻra, ragʻbatlantirish toʻlovining necha foizi rahbar va xodimlarni moddiy ragʻbatlantirishga yoʻn",
+   "correct": 3
   }
  },
  "answers": {
@@ -54713,7 +54717,8 @@
   "5219753435062081555:236301709": 0,
   "5217501635248397198:386634593": 0,
   "5217501635248397205:386634593": 1,
-  "5217501635248397034:1189950815": 2
+  "5217501635248397034:1189950815": 2,
+  "5219753435062081567:236301709": 3
  },
  "users": {
   "672629750": {
