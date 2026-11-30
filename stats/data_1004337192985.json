@@ -1,5 +1,5 @@
 {
- "offset": 33204893,
+ "offset": 33204895,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3784,6 +3784,10 @@
   "5217501635248397106": {
    "q": "PQ-316-sonli Qarorga koʻra, texnikumlarni saqlash xarajatlari qachondan boshlab Davlat byudjeti va toʻlov-kontrakt hisob",
    "correct": 2
+  },
+  "5217501635248397108": {
+   "q": "PF-190-son Farmonga koʻra, Migratsiya agentligi buyurtmalari qaysi jamgʻarma hisobidan moliyalashtiriladi?",
+   "correct": 3
   }
  },
  "answers": {
@@ -50483,7 +50487,8 @@
   "5211020980570297811:5828847218": 0,
   "5215249835434712109:236301709": 3,
   "5199880282081074297:188516795": 2,
-  "5211020980570297817:5828847218": 0
+  "5211020980570297817:5828847218": 0,
+  "5215249835434712233:236301709": 2
  },
  "users": {
   "672629750": {
