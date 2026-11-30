@@ -1,5 +1,5 @@
 {
- "offset": 33212901,
+ "offset": 33212903,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4036,6 +4036,10 @@
   "5219753435062081630": {
    "q": "PQ-316-sonli Qarorga koʻra, 2026 yildan boshlab qaysi sana «Kasb va mehnat kuni» sifatida keng nishonlanadi?",
    "correct": 0
+  },
+  "5219753435062081635": {
+   "q": "PQ-316-sonli Qarorga koʻra, «Kasbiy mahorat milliy tanlovi» oʻtkaziladigan kasblar soni nechta?",
+   "correct": 1
   }
  },
  "answers": {
@@ -55248,7 +55252,8 @@
   "5219753435062081589:6801874549": 1,
   "5219753435062081593:6801874549": 0,
   "5219753435062081594:6801874549": 3,
-  "5219753435062081597:6801874549": 2
+  "5219753435062081597:6801874549": 2,
+  "5219753435062081619:418731158": 0
  },
  "users": {
   "672629750": {
