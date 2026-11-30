@@ -2242,5 +2242,9 @@
  "5217638820798798016": {
   "q": "Yakuniy davlat attestatsiyasida koʻrgazmali-amaliy imtihon natijalari boʻyicha komissiya tomonidan qanday hujjat rasmiyl",
   "correct": 2
+ },
+ "5217638820798798021": {
+  "q": "Skaner qanday vazifani bajaradi?",
+  "correct": 1
  }
 }
