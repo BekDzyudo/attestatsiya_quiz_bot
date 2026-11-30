@@ -7052,6 +7052,10 @@
   "5217638820798798012": {
    "q": "Elektron pochta (email) xizmatining asosiy maqsadi nima?",
    "correct": 3
+  },
+  "5217638820798798016": {
+   "q": "Yakuniy davlat attestatsiyasida koʻrgazmali-amaliy imtihon natijalari boʻyicha komissiya tomonidan qanday hujjat rasmiyl",
+   "correct": 2
   }
  },
  "answers": {

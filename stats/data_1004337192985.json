@@ -1,5 +1,5 @@
 {
- "offset": 33210917,
+ "offset": 33210918,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3940,6 +3940,10 @@
   "5219753435062081534": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, masofaviy taʼlimni tashkil etish tartibini qaysi organ belgilaydi?",
    "correct": 0
+  },
+  "5219753435062081536": {
+   "q": "PF-190-sonli Farmonga koʻra, bitiruvchilar bandligini taʼminlash, texnikumlar ixtisoslashuvi va dasturlar mazmunini tako",
+   "correct": 3
   }
  },
  "answers": {
@@ -54007,7 +54011,8 @@
   "5219753435062081530:640024586": 2,
   "5219753435062081534:640024586": 0,
   "5206516109632607755:9245139605": 3,
-  "5219753435062081530:771869214": 2
+  "5219753435062081530:771869214": 2,
+  "5219753435062081534:771869214": 0
  },
  "users": {
   "672629750": {
