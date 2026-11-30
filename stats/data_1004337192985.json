@@ -1,5 +1,5 @@
 {
- "offset": 33214011,
+ "offset": 33214015,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4091,6 +4091,10 @@
   },
   "5219753435062081674": {
    "q": "PF-190-son Farmonga koʻra, 2027 yil 1 yanvardan boshlab Mashgʻulotlar milliy klassifikatoridagi malaka darajasiga mos di",
+   "correct": 1
+  },
+  "5219753435062081685": {
+   "q": "PQ-316-sonli Qarorga koʻra, texnikum direktori oʻrinbosariga lavozim maoshining necha foizi miqdorida har oylik ustama b",
    "correct": 1
   }
  },
@@ -55963,7 +55967,9 @@
   "5217501635248396972:8509657328": 3,
   "5219753435062081617:155464216": 0,
   "5219753435062081619:155464216": 0,
-  "5217501635248396963:8509657328": 0
+  "5217501635248396963:8509657328": 0,
+  "5217501635248396993:5828847218": 1,
+  "5219753435062081620:155464216": 0
  },
  "users": {
   "672629750": {
