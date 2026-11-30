@@ -1,5 +1,5 @@
 {
- "offset": 33212527,
+ "offset": 33212530,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4003,6 +4003,10 @@
   },
   "5219753435062081604": {
    "q": "PQ-316-sonli Qarorga koʻra, 2026 yil 1 yanvardan boshlab ishlab chiqarish taʼlimi ustasining bazaviy tarif stavkasi kimn",
+   "correct": 2
+  },
+  "5219753435062081606": {
+   "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumlaridagi malaka oshirish kurslarini qaysi tashkilot tashkil et",
    "correct": 2
   }
  },
@@ -54994,7 +54998,9 @@
   "5217501635248397229:6671734410": 1,
   "5217501635248397232:6671734410": 2,
   "5219753435062081593:108193844": 3,
-  "5217501635248397241:6671734410": 0
+  "5217501635248397241:6671734410": 0,
+  "5217501635248397242:6671734410": 2,
+  "5219753435062081594:108193844": 3
  },
  "users": {
   "672629750": {
