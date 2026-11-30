@@ -1,5 +1,5 @@
 {
- "offset": 33211413,
+ "offset": 33211415,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3960,6 +3960,10 @@
   "5219753435062081553": {
    "q": "PF-190-son Farmonga koʻra, Kasbiy taʼlim agentligi tizimiga oʻtkazish orqali qayta tashkil etiladigan texnikumlarning um",
    "correct": 1
+  },
+  "5219753435062081555": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2026 yil 1 yanvardan boshlab Agentlikning hududiy boshqarmalari qaysi organga tenglashtirila",
+   "correct": 0
   }
  },
  "answers": {
@@ -54317,7 +54321,8 @@
   "5217501635248397219:817651592": 1,
   "5208767909446293517:2057764615": 3,
   "5208767909446293518:2057764615": 2,
-  "5208767909446293521:2057764615": 0
+  "5208767909446293521:2057764615": 0,
+  "5208767909446293528:2057764615": 3
  },
  "users": {
   "672629750": {
