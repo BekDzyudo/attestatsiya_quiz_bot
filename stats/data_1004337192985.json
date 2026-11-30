@@ -1,5 +1,5 @@
 {
- "offset": 33211880,
+ "offset": 33211886,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3976,6 +3976,10 @@
   "5219753435062081577": {
    "q": "PF-190-son Farmonga nechta ilova mavjud?",
    "correct": 2
+  },
+  "5219753435062081579": {
+   "q": "Yakuniy davlat attestatsiyasida koʻrgazmali-amaliy imtihon natijalari boʻyicha komissiya tomonidan qanday hujjat rasmiyl",
+   "correct": 0
   }
  },
  "answers": {
@@ -54593,7 +54597,10 @@
   "5217501635248397186:1189950815": 1,
   "5217501635248397026:386634593": 1,
   "5213272780383982541:1929682890": 3,
-  "5219753435062081509:262746859": 1
+  "5219753435062081509:262746859": 1,
+  "5217501635248397027:386634593": 3,
+  "5211020980570297965:1929682890": 0,
+  "5217501635248397184:1189950815": 0
  },
  "users": {
   "672629750": {
