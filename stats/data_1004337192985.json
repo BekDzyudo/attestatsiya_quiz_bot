@@ -1,5 +1,5 @@
 {
- "offset": 33207328,
+ "offset": 33207330,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3856,6 +3856,10 @@
   "5217501635248397194": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, qayta tayyorlashda oʻquv yuklamasining eng koʻp hajmi har haft",
    "correct": 3
+  },
+  "5217501635248397198": {
+   "q": "Yakuniy davlat attestatsiyasidagi apellyatsiya komissiyasi bitiruvchining shikoyatini necha ish kuni ichida koʻrib chiqa",
+   "correct": 0
   }
  },
  "answers": {
@@ -51922,7 +51926,8 @@
   "5215249835434712163:5498024510": 3,
   "5215249835434712214:5498024510": 0,
   "5199880282081073984:814421550": 2,
-  "5215249835434712222:5498024510": 2
+  "5215249835434712222:5498024510": 2,
+  "5215249835434712226:5498024510": 1
  },
  "users": {
   "672629750": {
