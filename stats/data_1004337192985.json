@@ -1,5 +1,5 @@
 {
- "offset": 33205488,
+ "offset": 33205490,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3807,6 +3807,10 @@
   },
   "5217501635248397115": {
    "q": "PF-190-sonli Farmonga koʻra, norasmiy, informal taʼlim hamda amaliy tajriba asosida egallangan koʻnikmalar qanday usulda",
+   "correct": 0
+  },
+  "5217501635248397119": {
+   "q": "PF-190-sonli Farmonda belgilangan asosiy maqsad nima?",
    "correct": 0
   }
  },
@@ -50844,7 +50848,8 @@
   "5217501635248397104:289268182": 0,
   "5217501635248397106:289268182": 2,
   "5217501635248397115:289268182": 0,
-  "5217501635248397114:289268182": 0
+  "5217501635248397114:289268182": 0,
+  "5217501635248397112:289268182": 3
  },
  "users": {
   "672629750": {
