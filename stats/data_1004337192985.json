@@ -3816,6 +3816,10 @@
   "5217501635248397137": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirishda tinglovchi oʻquv mashgʻulotlarini uzrli saba",
    "correct": 0
+  },
+  "5217501635248397147": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Taʼlim tashkilotini boshqarishni quyidagilardan qaysilari amalga oshiradi?",
+   "correct": 1
   }
  },
  "answers": {
