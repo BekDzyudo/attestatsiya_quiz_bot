@@ -1,5 +1,5 @@
 {
- "offset": 33204434,
+ "offset": 33204436,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3771,6 +3771,10 @@
   },
   "5217501635248397101": {
    "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari mutaxassislarni qanday asosda jalb qiladi?",
+   "correct": 3
+  },
+  "5217501635248397102": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, davlat taʼlim oluvchilarni ijtimoiy himoya qilish doirasida quyidagilardan qaysi bir",
    "correct": 3
   }
  },
@@ -50222,7 +50226,8 @@
   "5215249835434711950:64221163": 1,
   "5474572247005925865:771869214": 2,
   "5211020980570297938:8509657328": 2,
-  "5474572247005925868:771869214": 2
+  "5474572247005925868:771869214": 2,
+  "5211020980570297942:8509657328": 3
  },
  "users": {
   "672629750": {
