@@ -1,5 +1,5 @@
 {
- "offset": 33204189,
+ "offset": 33204190,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3764,6 +3764,10 @@
   "5217501635248397038": {
    "q": "PF-190-sonli Farmon qaysi sohaga oid?",
    "correct": 1
+  },
+  "5217501635248397100": {
+   "q": "PQ-316-sonli Qarorga koʻra, texnikum umumtaʼlim fani oʻqituvchilari ish haqi fondiga nisbatan necha foiz miqdorida ragʻb",
+   "correct": 0
   }
  },
  "answers": {
@@ -50072,7 +50076,8 @@
   "5211019709259979132:770159410": 3,
   "5211019709259979142:770159410": 1,
   "5211019709259979154:770159410": 1,
-  "5211019709259979165:770159410": 0
+  "5211019709259979165:770159410": 0,
+  "5211019709259979178:770159410": 1
  },
  "users": {
   "672629750": {
