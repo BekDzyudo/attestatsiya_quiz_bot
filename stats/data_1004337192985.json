@@ -1,5 +1,5 @@
 {
- "offset": 33209350,
+ "offset": 33209356,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3912,6 +3912,10 @@
   "5219753435062081509": {
    "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar kasbiy sertifikatga ega ishlab chiqarish taʼlimi ustalari ulushi qancha foi",
    "correct": 1
+  },
+  "5219753435062081512": {
+   "q": "PQ-316-sonli Qarorga koʻra, dual taʼlim dasturlarini tashkil etgan ish beruvchilarga beriladigan imtiyozli kreditning en",
+   "correct": 0
   }
  },
  "answers": {
@@ -53108,7 +53112,10 @@
   "5203945082079680017:814421550": 1,
   "5203945082079680134:8633103894": 0,
   "5203945082079680021:814421550": 1,
-  "5215249835434712233:7242656295": 2
+  "5215249835434712233:7242656295": 2,
+  "5217501635248397149:1152193055": 3,
+  "5215249835434712235:7242656295": 1,
+  "5217501635248397224:640024586": 3
  },
  "users": {
   "672629750": {
