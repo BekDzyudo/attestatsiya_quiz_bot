@@ -3860,6 +3860,10 @@
   "5217501635248397198": {
    "q": "Yakuniy davlat attestatsiyasidagi apellyatsiya komissiyasi bitiruvchining shikoyatini necha ish kuni ichida koʻrib chiqa",
    "correct": 0
+  },
+  "5217501635248397205": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, mashgʻulotlar oraligʻidagi tanaffus kamida necha daqiqani tash",
+   "correct": 1
   }
  },
  "answers": {
