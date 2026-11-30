@@ -1,5 +1,5 @@
 {
- "offset": 33207454,
+ "offset": 33207455,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -3864,6 +3864,10 @@
   "5217501635248397205": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, mashgʻulotlar oraligʻidagi tanaffus kamida necha daqiqani tash",
    "correct": 1
+  },
+  "5217501635248397207": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2028 yildan boshlab kasbiy taʼlim dasturlari sifatini qaysi organ tanlov asosida oʻrganadi?",
+   "correct": 3
   }
  },
  "answers": {
@@ -52001,7 +52005,8 @@
   "5217501635248397184:817651592": 0,
   "5217501635248397186:817651592": 1,
   "5217501635248397194:817651592": 3,
-  "5217501635248397198:817651592": 0
+  "5217501635248397198:817651592": 0,
+  "5217501635248397205:817651592": 1
  },
  "users": {
   "672629750": {
