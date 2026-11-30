@@ -2366,5 +2366,9 @@
  "5219753435062081649": {
   "q": "PQ-316-sonli Qarorga koʻra, texnikumlarda bir nafar ishlab chiqarish taʼlimi ustasiga eng koʻpi bilan necha nafar oʻquvc",
   "correct": 1
+ },
+ "5219753435062081653": {
+  "q": "Yakuniy davlat attestatsiyasida «2» (qoniqarsiz) baho olgan bitiruvchining qayta topshirish jarayoni asosiy attestatsiya",
+  "correct": 0
  }
 }

@@ -1,5 +1,5 @@
 {
- "offset": 33213357,
+ "offset": 33213365,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4064,6 +4064,10 @@
   "5219753435062081649": {
    "q": "PQ-316-sonli Qarorga koʻra, texnikumlarda bir nafar ishlab chiqarish taʼlimi ustasiga eng koʻpi bilan necha nafar oʻquvc",
    "correct": 1
+  },
+  "5219753435062081653": {
+   "q": "Yakuniy davlat attestatsiyasida «2» (qoniqarsiz) baho olgan bitiruvchining qayta topshirish jarayoni asosiy attestatsiya",
+   "correct": 0
   }
  },
  "answers": {
@@ -55549,7 +55553,11 @@
   "5219753435062081610:233963624": 3,
   "5219753435062081617:233963624": 0,
   "5219753435062081619:233963624": 0,
-  "5219753435062081620:233963624": 0
+  "5219753435062081620:233963624": 0,
+  "5219753435062081624:233963624": 0,
+  "5219753435062081628:233963624": 0,
+  "5219753435062081630:233963624": 0,
+  "5219753435062081635:233963624": 1
  },
  "users": {
   "672629750": {
