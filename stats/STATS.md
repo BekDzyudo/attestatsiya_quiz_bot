@@ -1,4 +1,4 @@
-# Quiz statistikasi (2026-11-30 15:20, Toshkent)
+# Quiz statistikasi (2026-11-30 15:30, Toshkent)
 
 Hisobga olingan quizlar: 1758, ishtirokchilar: 13
 
@@ -15,7 +15,7 @@ Hisobga olingan quizlar: 1758, ishtirokchilar: 13
 | 9 | Dilmurodov Karamat (@Karamat_1992) | 148 | 141 | 289 | 51% |
 | 10 | D.B. Tojiyev (@dextor_07) | 138 | 140 | 278 | 50% |
 | 11 | Elyor Dusnazarov (@elyordusnazarov) | 93 | 104 | 197 | 47% |
-| 12 | С.Илхом (@saydiganiyev_ilhom) | 65 | 159 | 224 | 29% |
+| 12 | С.Илхом (@saydiganiyev_ilhom) | 65 | 164 | 229 | 28% |
 | 13 | Jamol | 1 | 0 | 1 | 100% |
 
 Guruh a'zolari (bot bilan): 13. Javob bergan: 13. Javob bermagan: taxminan 0.
