@@ -2142,5 +2142,9 @@
  "5217501635248397162": {
   "q": "Yakuniy davlat attestatsiyasini oʻtkazish jadvali attestatsiya boshlanishidan kamida necha kun oldin tasdiqlanadi?",
   "correct": 1
+ },
+ "5217501635248397174": {
+  "q": "Yakuniy davlat attestatsiyasi boʻyicha har yili 1 yanvarga qadar kasbiy taʼlim tashkiloti tomonidan qanday hujjat imzola",
+  "correct": 2
  }
 }
