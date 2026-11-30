@@ -1,5 +1,5 @@
 {
- "offset": 33213855,
+ "offset": 33213857,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4083,6 +4083,14 @@
   },
   "5219753435062081670": {
    "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kredit har bir milliard soʻm mablagʻ uchun kamida necha nafar oʻquvchini jalb etis",
+   "correct": 1
+  },
+  "5219753435062081673": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim tashkilotlari oʻz faoliyati tashqi baholashdan oʻtkazilishidan qancha vaqt o",
+   "correct": 3
+  },
+  "5219753435062081674": {
+   "q": "PF-190-son Farmonga koʻra, 2027 yil 1 yanvardan boshlab Mashgʻulotlar milliy klassifikatoridagi malaka darajasiga mos di",
    "correct": 1
   }
  },
@@ -55862,7 +55870,8 @@
   "5215249835434711957:5828847218": 3,
   "5215249835434711960:5828847218": 2,
   "5215249835434711964:5828847218": 0,
-  "5215249835434711965:5828847218": 1
+  "5215249835434711965:5828847218": 1,
+  "5215249835434711969:5828847218": 3
  },
  "users": {
   "672629750": {

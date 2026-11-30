@@ -2386,5 +2386,13 @@
  "5219753435062081670": {
   "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kredit har bir milliard soʻm mablagʻ uchun kamida necha nafar oʻquvchini jalb etis",
   "correct": 1
+ },
+ "5219753435062081673": {
+  "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim tashkilotlari oʻz faoliyati tashqi baholashdan oʻtkazilishidan qancha vaqt o",
+  "correct": 3
+ },
+ "5219753435062081674": {
+  "q": "PF-190-son Farmonga koʻra, 2027 yil 1 yanvardan boshlab Mashgʻulotlar milliy klassifikatoridagi malaka darajasiga mos di",
+  "correct": 1
  }
 }

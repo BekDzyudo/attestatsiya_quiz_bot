@@ -2366,5 +2366,13 @@
  "5219890620612483084": {
   "q": "CamScanner qanday dastur?",
   "correct": 0
+ },
+ "5219890620612483130": {
+  "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari mutaxassislarni qanday asosda jalb qiladi?",
+  "correct": 1
+ },
+ "5219890620612483131": {
+  "q": "PQ-316-sonli Qarorga koʻra, 9-sinf bitiruvchilarining kasbiy taʼlim bilan qamrovini necha foizga etkazish maqsad qilinga",
+  "correct": 3
  }
 }
