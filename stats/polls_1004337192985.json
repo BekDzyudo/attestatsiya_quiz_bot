@@ -2138,5 +2138,9 @@
  "5217501635248397158": {
   "q": "Yakuniy davlat attestatsiyasi boʻyicha tuzilgan hisobotlar va materiallar kasbiy taʼlim tashkiloti arxivida necha yil da",
   "correct": 0
+ },
+ "5217501635248397162": {
+  "q": "Yakuniy davlat attestatsiyasini oʻtkazish jadvali attestatsiya boshlanishidan kamida necha kun oldin tasdiqlanadi?",
+  "correct": 1
  }
 }
