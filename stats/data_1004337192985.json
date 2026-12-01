@@ -1,5 +1,5 @@
 {
- "offset": 33219415,
+ "offset": 33219417,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4292,6 +4292,10 @@
   "5220070858915059450": {
    "q": "PF-190-sonli Farmonga koʻra, xalqaro hamkorlikni mustahkamlash yoʻnalishida Agentlikning birinchi asosiy vazifasi nimada",
    "correct": 1
+  },
+  "5220070858915059464": {
+   "q": "PQ-316-sonli Qarorga koʻra, 5 yoshdan boshlab bolalarda kasblar haqida tasavvurlar shakllantiriladigan dastur nomi?",
+   "correct": 0
   }
  },
  "answers": {
@@ -59351,7 +59355,8 @@
   "5220070858915059351:1484885038": 1,
   "5220070858915059410:814421550": 1,
   "5220070858915059450:1190120358": 3,
-  "5220070858915059356:1484885038": 3
+  "5220070858915059356:1484885038": 3,
+  "5220070858915059361:1484885038": 2
  },
  "users": {
   "672629750": {
