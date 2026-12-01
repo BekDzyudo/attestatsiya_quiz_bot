@@ -1,5 +1,5 @@
 {
- "offset": 33217747,
+ "offset": 33217749,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4228,6 +4228,10 @@
   "5220070858915059309": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, mustaqil izlanuvchilik shakli tayanch doktorantura va doktoranturadan qaysi xususiya",
    "correct": 2
+  },
+  "5220070858915059317": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar xalqaro va qoʻshma taʼlim dasturlari joriy etilgan texnikumlar sonini necht",
+   "correct": 3
   }
  },
  "answers": {
@@ -58301,7 +58305,8 @@
   "5203945082079680034:1181809208": 3,
   "5213272780383982638:536329044": 2,
   "5217501635248396972:814421550": 3,
-  "5203945082079679918:5406035176": 1
+  "5203945082079679918:5406035176": 1,
+  "5217501635248396983:814421550": 1
  },
  "users": {
   "672629750": {

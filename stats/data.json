@@ -7324,6 +7324,10 @@
   "5222095953174994050": {
    "q": "Milliy axborot qidiruv tizimi nomi toʻgʻri berilgan qatorni belgilang?",
    "correct": 2
+  },
+  "5222095953174994073": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, taʼlim tashkilotlari talabgorlarni va (yoki) ularning ota-onasini quyidagilardan qay",
+   "correct": 2
   }
  },
  "answers": {
