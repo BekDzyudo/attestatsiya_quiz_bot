@@ -1,5 +1,5 @@
 {
- "offset": 33217507,
+ "offset": 33217511,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4224,6 +4224,10 @@
   "5220070858915059303": {
    "q": "PQ-316-sonli Qarorga koʻra, kasbiy taʼlim tizimidagi dual taʼlimning amaldagi ulushi necha foizga teng?",
    "correct": 3
+  },
+  "5220070858915059309": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, mustaqil izlanuvchilik shakli tayanch doktorantura va doktoranturadan qaysi xususiya",
+   "correct": 2
   }
  },
  "answers": {
@@ -58159,7 +58163,9 @@
   "5220070858915059276:249850940": 3,
   "5220070858915059282:249850940": 1,
   "5215249835434711950:814421550": 1,
-  "5199880282081074302:1917336550": 0
+  "5199880282081074302:1917336550": 0,
+  "5201693282265995142:5406035176": 0,
+  "5215249835434711955:814421550": 0
  },
  "users": {
   "672629750": {
