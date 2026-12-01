@@ -7200,6 +7200,10 @@
   "5222095953174993904": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Taʼlim tashkilotini boshqarishni quyidagilardan qaysilari amalga oshiradi?",
    "correct": 1
+  },
+  "5222095953174993908": {
+   "q": "PQ-316-sonli Qarorga koʻra, 7-sinfdan boshlab oʻquvchilarning kasbiy qiziqishi kimlar bilan birgalikda aniqlanadi?",
+   "correct": 2
   }
  },
  "answers": {
