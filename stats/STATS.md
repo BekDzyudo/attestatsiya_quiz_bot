@@ -1,4 +1,4 @@
-# Quiz statistikasi (2026-12-01 10:20, Toshkent)
+# Quiz statistikasi (2026-12-01 10:30, Toshkent)
 
 Hisobga olingan quizlar: 1808, ishtirokchilar: 13
 
