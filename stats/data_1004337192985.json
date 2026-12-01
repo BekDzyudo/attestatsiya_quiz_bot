@@ -1,5 +1,5 @@
 {
- "offset": 33217125,
+ "offset": 33217127,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4211,6 +4211,10 @@
   },
   "5220070858915059290": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, 100 ballik tizim doirasida 20 balldan kam ball toʻplagan boshq",
+   "correct": 3
+  },
+  "5220070858915059293": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirishning qanday shakllari mavjud?",
    "correct": 3
   }
  },
@@ -57931,7 +57935,8 @@
   "5199880282081074256:1917336550": 3,
   "5220070858915059290:48354397": 3,
   "5199880282081074259:1917336550": 0,
-  "5220070858915059282:48354397": 1
+  "5220070858915059282:48354397": 1,
+  "5211020980570297904:814421550": 3
  },
  "users": {
   "672629750": {
