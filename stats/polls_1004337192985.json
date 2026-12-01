@@ -2442,5 +2442,9 @@
  "5220070858915059226": {
   "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kreditning muddati qancha yil?",
   "correct": 1
+ },
+ "5220070858915059234": {
+  "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Quyidagilardan qaysi biri «Taʼlim sohasidagi asosiy prinsiplar» jumlasiga kirmaydi?",
+  "correct": 0
  }
 }
