@@ -1,5 +1,5 @@
 {
- "offset": 33218224,
+ "offset": 33218226,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4235,6 +4235,10 @@
   },
   "5220070858915059328": {
    "q": "PQ-316-sonli Qarorga koʻra, milliy reytingda eng yuqori oʻrinni egallagan nechta texnikum ragʻbatlantiriladi?",
+   "correct": 2
+  },
+  "5220070858915059333": {
+   "q": "PF-190-son Farmonga koʻra, 2027 yil 1 yanvardan boshlab Namangan, Samarqand va Toshkent shaharlarida qaysi sohalar kasbl",
    "correct": 2
   }
  },
@@ -58596,7 +58600,8 @@
   "5220070858915059258:814421550": 0,
   "5219753435062081685:233963624": 1,
   "5219753435062081695:233963624": 2,
-  "5220070858915059262:814421550": 0
+  "5220070858915059262:814421550": 0,
+  "5219753435062081673:1189950815": 3
  },
  "users": {
   "672629750": {
