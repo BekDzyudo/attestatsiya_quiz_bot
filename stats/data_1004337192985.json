@@ -1,5 +1,5 @@
 {
- "offset": 33216191,
+ "offset": 33216193,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4163,6 +4163,10 @@
   },
   "5220070858915059250": {
    "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari direktorlari va direktor oʻrinbosarlarini qanday asosda lavozimga tayinla",
+   "correct": 0
+  },
+  "5220070858915059251": {
+   "q": "PF-190-son Farmonga koʻra, Kambagʻallikni qisqartirish va bandlik vazirligi hamda Migratsiya agentligi buyurtmalari boʻy",
    "correct": 0
   }
  },
@@ -57330,7 +57334,8 @@
   "5217501635248397119:672629750": 0,
   "5220070858915059244:771869214": 3,
   "5217501635248397137:672629750": 0,
-  "5220070858915059250:771869214": 0
+  "5220070858915059250:771869214": 0,
+  "5217501635248397147:672629750": 1
  },
  "users": {
   "672629750": {
