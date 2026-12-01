@@ -1,5 +1,5 @@
 {
- "offset": 33219788,
+ "offset": 33219790,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4308,6 +4308,10 @@
   "5220070858915059497": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra «kadrlarni qayta tayyorlash» va «malaka oshirish» tushunchalari oʻrtasidagi farqni to",
    "correct": 2
+  },
+  "5220070858915059543": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, quyidagilardan qaysi biri taʼlim tashkilotlarining xalqaro hamkorlik shakllari sifat",
+   "correct": 0
   }
  },
  "answers": {
@@ -59600,7 +59604,8 @@
   "5220070858915059497:6062520260": 2,
   "5220070858915059497:8509657328": 2,
   "5220070858915059497:989514053": 2,
-  "5220070858915059497:64221163": 1
+  "5220070858915059497:64221163": 1,
+  "5220070858915059488:249850940": 1
  },
  "users": {
   "672629750": {
