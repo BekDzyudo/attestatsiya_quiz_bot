@@ -4252,6 +4252,10 @@
   "5220070858915059351": {
    "q": "Yakuniy davlat attestatsiyasida test topshiriqlari bajarilgandan soʻng javoblarni javoblar varaqasiga koʻchirish uchun n",
    "correct": 1
+  },
+  "5220070858915059356": {
+   "q": "Yakuniy davlat attestatsiyasi jarayonlari ota-onalar va kuzatuvchilar uchun qanday tartibda tashkil etiladi?",
+   "correct": 3
   }
  },
  "answers": {
