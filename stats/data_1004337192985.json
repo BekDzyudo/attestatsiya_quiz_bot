@@ -1,5 +1,5 @@
 {
- "offset": 33220942,
+ "offset": 33220948,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4367,6 +4367,14 @@
   },
   "5220070858915059677": {
    "q": "Yakuniy davlat attestatsiyasidagi koʻrgazmali-amaliy imtihon orqali bitiruvchining qanday xususiyati aniqlanadi?",
+   "correct": 2
+  },
+  "5220070858915059683": {
+   "q": "PQ-316-sonli Qarorga koʻra, kasbiy taʼlim tizimida dual taʼlim ulushini necha foizga yetkazish maqsad qilingan?",
+   "correct": 3
+  },
+  "5220070858915059684": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim tashkilotining ustavida quyidagilardan qaysi biri KOʻRSATILMAYDI?",
    "correct": 2
   }
  },
@@ -60327,7 +60335,10 @@
   "5203945082079680134:411898036": 0,
   "5220070858915059351:155464216": 1,
   "5220070858915059356:155464216": 3,
-  "5220070858915059361:155464216": 2
+  "5220070858915059361:155464216": 2,
+  "5220070858915059363:155464216": 3,
+  "5206516109632608001:1073438986": 1,
+  "5203945082079680135:411898036": 3
  },
  "users": {
   "672629750": {
