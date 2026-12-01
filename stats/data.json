@@ -7256,6 +7256,10 @@
   "5222095953174993978": {
    "q": "MS Excelda berilgan B21: C24 diapazonda nechta katak mavjud?",
    "correct": 2
+  },
+  "5222095953174993980": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra «kadrlarni qayta tayyorlash» va «malaka oshirish» tushunchalari oʻrtasidagi farqni to",
+   "correct": 0
   }
  },
  "answers": {
