@@ -17,5 +17,3 @@ Hisobga olingan quizlar: 1865, ishtirokchilar: 13
 | 11 | Elyor Dusnazarov (@elyordusnazarov) | 93 | 104 | 197 | 47% |
 | 12 | С.Илхом (@saydiganiyev_ilhom) | 65 | 164 | 229 | 28% |
 | 13 | Jamol | 1 | 0 | 1 | 100% |
-
-Guruh a'zolari (bot bilan): 13. Javob bergan: 13. Javob bermagan: taxminan 0.
