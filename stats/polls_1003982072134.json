@@ -2434,5 +2434,9 @@
  "5222095953174993972": {
   "q": "Yakuniy davlat attestatsiyasi komissiyasining tarkibi kamida necha nafardan iborat boʻladi?",
   "correct": 3
+ },
+ "5222095953174993973": {
+  "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari taʼlim xizmatlari narxini nimaga asoslanib belgilaydi?",
+  "correct": 1
  }
 }
