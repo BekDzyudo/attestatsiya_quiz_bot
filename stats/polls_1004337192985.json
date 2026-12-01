@@ -2622,5 +2622,9 @@
  "5220070858915059610": {
   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, qayta tayyorlashning davomiyligi kamida qancha etib belgilanga",
   "correct": 3
+ },
+ "5220070858915059621": {
+  "q": "Yakuniy davlat attestatsiyasida test topshiriqlari jami necha savoldan iborat boʻladi hamda ularni bajarish uchun necha ",
+  "correct": 1
  }
 }
