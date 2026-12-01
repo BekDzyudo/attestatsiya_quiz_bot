@@ -7504,6 +7504,14 @@
   "5222095953174994731": {
    "q": "PQ-316-sonli Qarorga koʻra, texnikumga yoʻnaltirish 9-sinf yakuni boʻyicha imtihon natijasiga koʻra qaysi yildan boshlab",
    "correct": 0
+  },
+  "5222095953174994759": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Quyidagilardan qaysi biri taʼlim oluvchilarning majburiyatlari jumlasiga KIRMAYDI?",
+   "correct": 1
+  },
+  "5222095953174994760": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, attestatsiya komissiyasi necha kishidan iborat tarkibda tuzila",
+   "correct": 0
   }
  },
  "answers": {
@@ -18536,7 +18544,8 @@
   "5222095953174994073:289268182": 2,
   "5222095953174994097:289268182": 3,
   "5222095953174994113:289268182": 2,
-  "5222095953174994121:289268182": 0
+  "5222095953174994121:289268182": 0,
+  "5222095953174994124:289268182": 1
  },
  "users": {
   "1007925524": {

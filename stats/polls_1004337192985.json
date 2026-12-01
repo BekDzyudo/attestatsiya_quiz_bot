@@ -2714,5 +2714,13 @@
  "5222322658728744456": {
   "q": "Yakuniy davlat attestatsiyasida test topshiriqlarini kim tomonidan ishlab chiqiladi?",
   "correct": 1
+ },
+ "5222322658728744467": {
+  "q": "PQ-316-sonli Qarorga koʻra, «yoʻl xaritasi» qaysi yillar uchun ishlab chiqilgan?",
+  "correct": 3
+ },
+ "5222322658728744468": {
+  "q": "PF-190-sonli Farmonda nechta ilova bor?",
+  "correct": 1
  }
 }
