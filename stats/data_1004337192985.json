@@ -1,5 +1,5 @@
 {
- "offset": 33222347,
+ "offset": 33222351,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4428,6 +4428,10 @@
   "5222322658728744476": {
    "q": "PF-190-sonli Farmonga koʻra, davlat organlari va tashkilotlari kasbga oʻqitish buyurtmalarini qayerga joylashtirish huqu",
    "correct": 3
+  },
+  "5222322658728744480": {
+   "q": "PQ-316-sonli Qarorga koʻra, xorijda malaka oshirish va stajirovka dasturlarida ishtirok etgan pedagoglarning amaldagi so",
+   "correct": 1
   }
  },
  "answers": {
@@ -61144,7 +61148,10 @@
   "5222322658728744471:2057764615": 3,
   "5220070858915059703:5498024510": 3,
   "5220070858915059684:197935978": 2,
-  "5222322658728744476:2057764615": 3
+  "5222322658728744476:2057764615": 3,
+  "5220070858915059705:5498024510": 3,
+  "5220070858915059687:197935978": 1,
+  "5220070858915059707:5498024510": 1
  },
  "users": {
   "672629750": {
