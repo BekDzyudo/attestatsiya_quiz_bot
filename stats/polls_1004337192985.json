@@ -2598,5 +2598,9 @@
  "5220070858915059464": {
   "q": "PQ-316-sonli Qarorga koʻra, 5 yoshdan boshlab bolalarda kasblar haqida tasavvurlar shakllantiriladigan dastur nomi?",
   "correct": 0
+ },
+ "5220070858915059488": {
+  "q": "Kasbiy taʼlim tashkilotidagi yakuniy davlat attestatsiyasi jadvali kimning buyrugʻi bilan tasdiqlanadi?",
+  "correct": 1
  }
 }

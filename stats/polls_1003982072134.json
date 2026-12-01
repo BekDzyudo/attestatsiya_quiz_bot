@@ -2574,5 +2574,9 @@
  "5222095953174994170": {
   "q": "MS Excelda berilgan A2;C12 diapazonda nechta katak mavjud?",
   "correct": 0
+ },
+ "5222095953174994189": {
+  "q": ".doc ushbu fayl kengaytmasi qaysi dasturga tegishli?",
+  "correct": 1
  }
 }
