@@ -1,5 +1,5 @@
 {
- "offset": 33221537,
+ "offset": 33221539,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4396,6 +4396,10 @@
   "5220070858915059703": {
    "q": "PQ-316-sonli Qarorga koʻra, 2026 yildan boshlab har yili texnikumlar oʻquvchilari oʻrtasida qanday tanlov oʻtkaziladi?",
    "correct": 3
+  },
+  "5220070858915059705": {
+   "q": "PQ-316-sonli Qarorga koʻra, texnikumga yoʻnaltirish 9-sinf yakuni boʻyicha imtihon natijasiga koʻra qaysi yildan boshlab",
+   "correct": 1
   }
  },
  "answers": {
@@ -60689,7 +60693,8 @@
   "5203945082079680022:7409311796": 1,
   "5203945082079680023:7409311796": 3,
   "5220070858915059450:289268182": 1,
-  "5220070858915059410:289268182": 1
+  "5220070858915059410:289268182": 1,
+  "5220070858915059406:289268182": 3
  },
  "users": {
   "672629750": {
