@@ -1,5 +1,5 @@
 {
- "offset": 33221160,
+ "offset": 33221161,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4380,6 +4380,10 @@
   "5220070858915059687": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, dual taʼlimda amaliy qism qayerda amalga oshiriladi?",
    "correct": 1
+  },
+  "5220070858915059692": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, ikki akademik oʻquv soati davomiyligi uzluksiz necha daqiqani ",
+   "correct": 0
   }
  },
  "answers": {
@@ -60471,7 +60475,8 @@
   "5220070858915059317:411898036": 3,
   "5220070858915059543:771869214": 0,
   "5220070858915059595:771869214": 1,
-  "5220070858915059610:771869214": 3
+  "5220070858915059610:771869214": 3,
+  "5220070858915059621:771869214": 1
  },
  "users": {
   "672629750": {
