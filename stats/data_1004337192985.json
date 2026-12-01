@@ -1,5 +1,5 @@
 {
- "offset": 33218701,
+ "offset": 33218702,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4256,6 +4256,10 @@
   "5220070858915059356": {
    "q": "Yakuniy davlat attestatsiyasi jarayonlari ota-onalar va kuzatuvchilar uchun qanday tartibda tashkil etiladi?",
    "correct": 3
+  },
+  "5220070858915059361": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Nodavlat taʼlim tashkilotlari taʼlim faoliyati bilan shugʻullanishga qaysi vaqtdan ",
+   "correct": 2
   }
  },
  "answers": {
@@ -58886,7 +58890,8 @@
   "5206516109632607741:1181809208": 2,
   "5206516109632607748:1181809208": 2,
   "5220070858915059346:386634593": 2,
-  "5220070858915059356:125126380": 3
+  "5220070858915059356:125126380": 3,
+  "5220070858915059351:125126380": 1
  },
  "users": {
   "672629750": {
