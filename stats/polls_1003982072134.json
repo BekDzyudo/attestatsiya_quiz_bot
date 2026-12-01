@@ -2602,5 +2602,9 @@
  "5222095953174994285": {
   "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar kasbiy taʼlim tizimini isloh qilish boʻyicha nechta asosiy maqsadli koʻrsat",
   "correct": 1
+ },
+ "5222095953174994295": {
+  "q": "PQ-316-sonli Qarorga koʻra, dual taʼlim shaklida tahsil olayotgan oʻquvchilarga stipendiya qaysi oʻquv yilidan boshlab t",
+  "correct": 0
  }
 }
