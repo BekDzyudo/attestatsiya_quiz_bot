@@ -2426,5 +2426,9 @@
  "5220070858915059218": {
   "q": "Yakuniy davlat attestatsiyasining asosiy maqsadi nimadan iborat?",
   "correct": 0
+ },
+ "5220070858915059219": {
+  "q": "PF-190-sonli Farmonga koʻra, kasbiy taʼlim faoliyatini davlat taʼlim standartlari asosida tashkil qilgan texnikumlar va ",
+  "correct": 1
  }
 }
