@@ -1,5 +1,5 @@
 {
- "offset": 33221910,
+ "offset": 33221917,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4408,6 +4408,10 @@
   "5222322658728744453": {
    "q": "Yakuniy davlat attestatsiyasida dual taʼlim shaklida taʼlim olgan bitiruvchilarning koʻrgazmali-amaliy imtihon jarayonla",
    "correct": 3
+  },
+  "5222322658728744456": {
+   "q": "Yakuniy davlat attestatsiyasida test topshiriqlarini kim tomonidan ishlab chiqiladi?",
+   "correct": 1
   }
  },
  "answers": {
@@ -60905,7 +60909,12 @@
   "5220070858915059703:770159410": 3,
   "5220070858915059684:236301709": 2,
   "5222322658728744453:289268182": 3,
-  "5220070858915059705:770159410": 1
+  "5220070858915059705:770159410": 1,
+  "5220070858915059707:770159410": 1,
+  "5220070858915059628:418731158": 1,
+  "5220070858915059687:236301709": 1,
+  "5220070858915059707:108193844": 1,
+  "5220070858915059707:289268182": 1
  },
  "users": {
   "672629750": {
