@@ -1,5 +1,5 @@
 {
- "offset": 33218476,
+ "offset": 33218477,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4244,6 +4244,10 @@
   "5220070858915059341": {
    "q": "PQ-316-sonli Qarorga koʻra, 5—6-sinf oʻquvchilarining kasbiy faoliyatga qiziqishlari rivojlantiriladigan dastur nomi?",
    "correct": 0
+  },
+  "5220070858915059346": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, kredit-modul tizimida 1 kredit necha soatlik oʻquv yuklamasiga",
+   "correct": 2
   }
  },
  "answers": {
@@ -58768,7 +58772,8 @@
   "5220070858915059317:951585221": 3,
   "5206516109632607809:5406035176": 2,
   "5220070858915059328:951585221": 2,
-  "5206516109632607811:5406035176": 1
+  "5206516109632607811:5406035176": 1,
+  "5220070858915059333:951585221": 2
  },
  "users": {
   "672629750": {
