@@ -2682,5 +2682,9 @@
  "5222095953174994710": {
   "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumlari boshqa texnikumlar uchun nima vazifasini bajaradi?",
   "correct": 0
+ },
+ "5222095953174994726": {
+  "q": "PQ-316-sonli Qarorga koʻra, reytingda eng yuqori oʻrinni egallagan texnikumlar har biri bazaviy hisoblash miqdorining ne",
+  "correct": 3
  }
 }
