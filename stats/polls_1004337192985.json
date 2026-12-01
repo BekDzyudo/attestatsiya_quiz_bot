@@ -2422,5 +2422,9 @@
  "5220070858915059217": {
   "q": "Yakuniy davlat attestatsiyasi komissiyasining asosiy vazifalari nimadan iborat?",
   "correct": 2
+ },
+ "5220070858915059218": {
+  "q": "Yakuniy davlat attestatsiyasining asosiy maqsadi nimadan iborat?",
+  "correct": 0
  }
 }
