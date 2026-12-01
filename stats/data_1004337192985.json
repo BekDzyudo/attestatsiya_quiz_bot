@@ -1,5 +1,5 @@
 {
- "offset": 33217192,
+ "offset": 33217194,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4216,6 +4216,10 @@
   "5220070858915059293": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirishning qanday shakllari mavjud?",
    "correct": 3
+  },
+  "5220070858915059301": {
+   "q": "PF-190-sonli Farmonga koʻra, Agentlik markaziy apparatining cheklangan shtatlar soni nechta?",
+   "correct": 0
   }
  },
  "answers": {
@@ -57972,7 +57976,8 @@
   "5220070858915059268:6564730738": 2,
   "5220070858915059274:6564730738": 0,
   "5220070858915059276:6564730738": 3,
-  "5220070858915059282:6564730738": 1
+  "5220070858915059282:6564730738": 1,
+  "5211020980570297942:814421550": 2
  },
  "users": {
   "672629750": {
