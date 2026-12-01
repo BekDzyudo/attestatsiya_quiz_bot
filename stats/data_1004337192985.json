@@ -1,5 +1,5 @@
 {
- "offset": 33219171,
+ "offset": 33219173,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4280,6 +4280,10 @@
   "5220070858915059381": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, umumiy oʻrta taʼlimning qaysi bosqichida va qaysi sinfdan soʻng professional tashxis",
    "correct": 1
+  },
+  "5220070858915059406": {
+   "q": "PQ-316-sonli Qarorga koʻra, xorijda malaka oshirish va stajirovka oʻtash dasturlarida ishtirok etgan pedagoglar sonini n",
+   "correct": 3
   }
  },
  "answers": {
@@ -59208,7 +59212,8 @@
   "5220070858915059381:125126380": 1,
   "5220070858915059374:125126380": 2,
   "5220070858915059370:125126380": 0,
-  "5220070858915059370:1338396740": 0
+  "5220070858915059370:1338396740": 0,
+  "5220070858915059374:1338396740": 2
  },
  "users": {
   "672629750": {
