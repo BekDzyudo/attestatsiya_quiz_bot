@@ -7268,6 +7268,14 @@
   "5222095953174993984": {
    "q": "PowerPoint dasturida yangi slayd qoʻshish uchun qaysi tugmani bosish kerak?",
    "correct": 3
+  },
+  "5222095953174993987": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Bakalavriat va magistratura bosqichlari uchun qonunda belgilangan minimal oʻqish dav",
+   "correct": 2
+  },
+  "5222095953174993988": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, professional taʼlim egallanadigan kasb va mutaxassislik boʻyicha qanday darajalarni ",
+   "correct": 1
   }
  },
  "answers": {
