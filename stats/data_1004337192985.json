@@ -1,5 +1,5 @@
 {
- "offset": 33220271,
+ "offset": 33220273,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4351,6 +4351,10 @@
   },
   "5220070858915059660": {
    "q": "PF-190-sonli Farmonga koʻra, hududiy tadbirkorlar kengashi tarkibiga kimlar kiritiladi?",
+   "correct": 1
+  },
+  "5220070858915059663": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, falsafa doktori (PhD) ilmiy darajasiga daʼvogar izlanuvchilar uchun ishlab chiqarish",
    "correct": 1
   }
  },
@@ -59919,7 +59923,8 @@
   "5220070858915059255:6671734410": 2,
   "5220070858915059628:108193844": 1,
   "5220070858915059256:6671734410": 3,
-  "5220070858915059632:108193844": 1
+  "5220070858915059632:108193844": 1,
+  "5220070858915059258:6671734410": 0
  },
  "users": {
   "672629750": {
