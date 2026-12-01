@@ -1,5 +1,5 @@
 {
- "offset": 33220571,
+ "offset": 33220573,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4359,6 +4359,10 @@
   },
   "5220070858915059669": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, professional taʼlim egallanadigan kasb va mutaxassislik boʻyicha qanday darajalarni ",
+   "correct": 1
+  },
+  "5220070858915059676": {
+   "q": "PF-190-sonli Farmonga koʻra, 2026 yildan boshlab har yili Kasbiy taʼlimni rivojlantirish jamgʻarmasiga respublika byudje",
    "correct": 1
   }
  },
@@ -60104,7 +60108,8 @@
   "5220070858915059639:1612104094": 2,
   "5203945082079679993:1073438986": 1,
   "5220070858915059648:262746859": 2,
-  "5220070858915059656:6801874549": 0
+  "5220070858915059656:6801874549": 0,
+  "5203945082079679994:1073438986": 1
  },
  "users": {
   "672629750": {
