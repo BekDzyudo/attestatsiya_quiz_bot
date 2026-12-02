@@ -1,6 +1,6 @@
 # Quiz statistikasi (2026-12-02 20:40, Toshkent)
 
-Hisobga olingan quizlar: 1950, ishtirokchilar: 13
+Hisobga olingan quizlar: 1951, ishtirokchilar: 13
 
 | # | Ishtirokchi | To'g'ri | Noto'g'ri | Jami | Natija |
 |---|---|---|---|---|---|
