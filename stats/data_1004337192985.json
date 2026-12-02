@@ -1,5 +1,5 @@
 {
- "offset": 33228826,
+ "offset": 33228828,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4600,6 +4600,10 @@
   "5224414659989215032": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirish kurslari tinglovchilari 3 yilda kamida qancha ",
    "correct": 2
+  },
+  "5224414659989215036": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirishning bir haftalik auditoriya oʻquv yuklamasinin",
+   "correct": 3
   }
  },
  "answers": {
@@ -64897,7 +64901,8 @@
   "5224414659989215032:236301709": 2,
   "5222322658728744591:1189950815": 0,
   "5222322658728744598:1189950815": 0,
-  "5222322658728744607:1189950815": 0
+  "5222322658728744607:1189950815": 0,
+  "5222322658728744613:1189950815": 0
  },
  "users": {
   "672629750": {
