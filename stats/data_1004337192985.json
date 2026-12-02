@@ -4648,6 +4648,11 @@
   "5224414659989215058": {
    "q": "Yakuniy davlat attestatsiyasida Oʻzbekiston tarixi fanidan davlat imtihoni qaysi guruhlarda oʻtkaziladi?",
    "correct": 3
+  },
+  "5224414659989215076": {
+   "q": "PQ-316-sonli Qarorga koʻra, menejerlik oʻquv kursini kim tashkil etadi?",
+   "correct": 1,
+   "mid": 1685
   }
  },
  "answers": {
