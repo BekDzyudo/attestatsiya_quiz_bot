@@ -1,5 +1,5 @@
 {
- "offset": 33230084,
+ "offset": 33230086,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4692,6 +4692,11 @@
   "5224414659989215125": {
    "q": "PF-190-sonli Farmonga koʻra, mulkchilik shaklidan qatʼiy nazar barcha kasbiy taʼlim tashkilotlari uchun majburiy boʻlgan",
    "correct": 0
+  },
+  "5224414659989215128": {
+   "q": "PQ-316-sonli Qarorga koʻra, qaysi yilga qadar texnikumlar faoliyatini tugatish, ularga tegishli yer uchastkalari hamda b",
+   "correct": 2,
+   "mid": 1698
   }
  },
  "answers": {
@@ -65783,7 +65788,8 @@
   "5224414659989215121:361217538": 2,
   "5224414659989215003:817651592": 2,
   "5224414659989215010:817651592": 0,
-  "5224414659989215125:361217538": 0
+  "5224414659989215125:361217538": 0,
+  "5224414659989215013:817651592": 1
  },
  "users": {
   "672629750": {
