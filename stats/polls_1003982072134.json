@@ -2890,5 +2890,9 @@
  "5224550157617470073": {
   "q": "PQ-316-sonli Qarorga koʻra, «Kasbiy mahorat milliy tanlovi» oʻtkaziladigan kasblar soni nechta?",
   "correct": 2
+ },
+ "5224550157617470075": {
+  "q": "URL (Uniform Resource Locator) nima?",
+  "correct": 3
  }
 }
