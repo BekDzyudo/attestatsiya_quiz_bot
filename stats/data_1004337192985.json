@@ -1,5 +1,5 @@
 {
- "offset": 33227061,
+ "offset": 33227063,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4512,6 +4512,10 @@
   "5224414659989214956": {
    "q": "PQ-316 sonli Qarorga koʻra, texnikumlar umumtaʼlim fanlari oʻqituvchilarining malakasi qayerda oshiriladi?",
    "correct": 0
+  },
+  "5224414659989214957": {
+   "q": "Yakuniy davlat attestatsiyasida bitiruvchi «2» (qoniqarsiz) baho olgan taqdirda, u shu oʻquv yilida tegishli imtihonni n",
+   "correct": 1
   }
  },
  "answers": {
@@ -63740,7 +63744,8 @@
   "5222322658728744615:6062520260": 3,
   "5224414659989214956:1864535284": 0,
   "5224414659989214956:672629750": 0,
-  "5222322658728744586:8813373496": 0
+  "5222322658728744586:8813373496": 0,
+  "5222322658728744591:8813373496": 0
  },
  "users": {
   "672629750": {
