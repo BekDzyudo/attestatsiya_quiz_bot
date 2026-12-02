@@ -1,5 +1,5 @@
 {
- "offset": 33227846,
+ "offset": 33227847,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4535,6 +4535,10 @@
   },
   "5224414659989214972": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, mashgʻulotlar oraligʻidagi tanaffus kamida necha daqiqani tash",
+   "correct": 1
+  },
+  "5224414659989214975": {
+   "q": "Yakuniy davlat attestatsiyasidagi apellyatsiya komissiyasi bitiruvchining shikoyatini necha ish kuni ichida koʻrib chiqa",
    "correct": 1
   }
  },

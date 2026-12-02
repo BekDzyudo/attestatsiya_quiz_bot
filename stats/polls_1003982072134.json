@@ -2870,5 +2870,9 @@
  "5224550157617470047": {
   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirish faoliyati kamida qancha hajmdagi oʻquv dasturl",
   "correct": 2
+ },
+ "5224550157617470055": {
+  "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, qayta tayyorlashning davomiyligi kamida qancha etib belgilanga",
+  "correct": 0
  }
 }
