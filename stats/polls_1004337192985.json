@@ -2931,5 +2931,10 @@
   "q": "Yakuniy davlat attestatsiyasida Oʻzbekiston tarixi fanidan davlat imtihonini qaysi oʻqituvchilar oʻtkaza oladi?",
   "correct": 2,
   "mid": 1678
+ },
+ "5224414659989215049": {
+  "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, davlat taʼlim oluvchilarni ijtimoiy himoya qilish doirasida quyidagilardan qaysi bir",
+  "correct": 3,
+  "mid": 1679
  }
 }
