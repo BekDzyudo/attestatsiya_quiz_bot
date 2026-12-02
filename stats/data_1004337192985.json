@@ -1,5 +1,5 @@
 {
- "offset": 33228101,
+ "offset": 33228102,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4560,6 +4560,10 @@
   "5224414659989214986": {
    "q": "Yakuniy davlat attestatsiyasini oʻtkazish jadvali attestatsiya boshlanishidan kamida necha kun oldin tasdiqlanadi?",
    "correct": 1
+  },
+  "5224414659989215003": {
+   "q": "Yakuniy davlat attestatsiyasi boʻyicha tuzilgan hisobotlar va materiallar kasbiy taʼlim tashkiloti arxivida necha yil da",
+   "correct": 2
   }
  },
  "answers": {
@@ -64406,7 +64410,8 @@
   "5224414659989214986:1767314278": 1,
   "5224414659989214980:771869214": 0,
   "5224414659989214982:771869214": 1,
-  "5224414659989214986:771869214": 1
+  "5224414659989214986:771869214": 1,
+  "5224414659989214980:249850940": 0
  },
  "users": {
   "672629750": {
