@@ -1,5 +1,5 @@
 {
- "offset": 33223356,
+ "offset": 33223358,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4444,6 +4444,10 @@
   "5222322658728744572": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirish kurslaridagi oʻquv jarayoni tinglovchilar soni",
    "correct": 1
+  },
+  "5222322658728744575": {
+   "q": "Yakuniy davlat attestatsiyasida oʻrta va oʻrta maxsus kasbiy taʼlim boʻyicha davlat imtihoni qaysi fanlardan test shakli",
+   "correct": 0
   }
  },
  "answers": {
@@ -61698,7 +61702,9 @@
   "5220070858915059628:1007925524": 1,
   "5220070858915059621:1007925524": 1,
   "5220070858915059610:1007925524": 3,
-  "5222322658728744572:989514053": 1
+  "5222322658728744572:989514053": 1,
+  "5220070858915059595:1007925524": 1,
+  "5220070858915059628:672629750": 1
  },
  "users": {
   "672629750": {
