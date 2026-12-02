@@ -1,5 +1,5 @@
 {
- "offset": 33229545,
+ "offset": 33229547,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4656,6 +4656,11 @@
   "5224414659989215078": {
    "q": "PQ-316-sonli Qarorga koʻra, ragʻbatlantirish toʻlovining necha foizi moddiy-texnika bazasini mustahkamlashga yoʻnaltiril",
    "correct": 2
+  },
+  "5224414659989215080": {
+   "q": "PQ-316-sonli Qarorga koʻra, dual taʼlim rejasidagi oʻquvchining kasbiy koʻnikmalar hamda intizomi qoniqarsiz baholangand",
+   "correct": 3,
+   "mid": 1687
   }
  },
  "answers": {
@@ -65397,7 +65402,8 @@
   "5224414659989215058:108193844": 3,
   "5224414659989215039:5828847218": 0,
   "5224414659989215040:5828847218": 0,
-  "5224414659989215058:125126380": 3
+  "5224414659989215058:125126380": 3,
+  "5224414659989215076:125126380": 3
  },
  "users": {
   "672629750": {
