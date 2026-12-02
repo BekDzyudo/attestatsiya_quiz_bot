@@ -1,5 +1,5 @@
 {
- "offset": 33223856,
+ "offset": 33223858,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4452,6 +4452,10 @@
   "5222322658728744578": {
    "q": "PQ-316-sonli Qarorga koʻra, qaror ijrosini nazorat qilish boʻyicha Hisob palatasi qaysi organ bilan birgalikda ish olib ",
    "correct": 2
+  },
+  "5222322658728744581": {
+   "q": "PF-190-sonli Farmonga koʻra, bitiruvchilar bandligini taʼminlash, texnikumlar ixtisoslashuvi va dasturlar mazmunini tako",
+   "correct": 3
   }
  },
  "answers": {
@@ -61996,7 +62000,8 @@
   "5222322658728744575:289268182": 0,
   "5217501635248397241:1007925524": 0,
   "5222322658728744578:289268182": 2,
-  "5220070858915059370:301905367": 0
+  "5220070858915059370:301905367": 0,
+  "5217501635248397232:1007925524": 2
  },
  "users": {
   "672629750": {
