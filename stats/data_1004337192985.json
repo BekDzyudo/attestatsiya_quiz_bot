@@ -4612,6 +4612,11 @@
   "5224414659989215039": {
    "q": "Kasbiy taʼlim tashkilotining oʻquv dasturlarini toʻliq tugatgan, lekin attestatsiyada qatnashmagan bitiruvchilar komissi",
    "correct": 0
+  },
+  "5224414659989215040": {
+   "q": "PF-190-son Farmonga koʻra, Migratsiya agentligi buyurtmalari qaysi jamgʻarma hisobidan moliyalashtiriladi?",
+   "correct": 0,
+   "mid": 1676
   }
  },
  "answers": {
