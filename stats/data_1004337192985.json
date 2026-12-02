@@ -4588,6 +4588,14 @@
   "5224414659989215025": {
    "q": "PF-190-sonli Farmonda belgilangan asosiy maqsad nima?",
    "correct": 0
+  },
+  "5224414659989215026": {
+   "q": "PF-190-sonli Farmonga koʻra, norasmiy, informal taʼlim hamda amaliy tajriba asosida egallangan koʻnikmalar qanday usulda",
+   "correct": 3
+  },
+  "5224414659989215027": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Rasmiy, norasmiy va informal taʼlimlar oʻrtasidagi farqni toʻgʻri ifodalagan variant",
+   "correct": 3
   }
  },
  "answers": {
