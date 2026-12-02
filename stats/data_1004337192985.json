@@ -4576,6 +4576,14 @@
   "5224414659989215015": {
    "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar kasbiy taʼlim tizimini isloh qilish boʻyicha nechta asosiy maqsadli koʻrsat",
    "correct": 1
+  },
+  "5224414659989215022": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Taʼlim tashkilotini boshqarishni quyidagilardan qaysilari amalga oshiradi?",
+   "correct": 0
+  },
+  "5224414659989215023": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirishda tinglovchi oʻquv mashgʻulotlarini uzrli saba",
+   "correct": 1
   }
  },
  "answers": {
