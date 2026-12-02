@@ -7572,6 +7572,10 @@
   "5224347752988678545": {
    "q": "PQ-316-sonli Qarorga koʻra, texnikumlarda bir nafar ishlab chiqarish taʼlimi ustasiga eng koʻpi bilan necha nafar oʻquvc",
    "correct": 1
+  },
+  "5224347752988678547": {
+   "q": "PQ-316-sonli Qarorga koʻra, 9-sinfni tamomlagan bitiruvchilar orasidan qabul qilingan oʻquvchilar qaysi manba hisobidan ",
+   "correct": 1
   }
  },
  "answers": {
@@ -18656,7 +18660,8 @@
   "5206269874862562919:262746859": 1,
   "5206269874862562921:262746859": 1,
   "5222095953174994909:1805166872": 1,
-  "5206269874862562926:262746859": 2
+  "5206269874862562926:262746859": 2,
+  "5206269874862562931:262746859": 0
  },
  "users": {
   "1007925524": {
