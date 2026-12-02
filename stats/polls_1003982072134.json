@@ -2810,5 +2810,9 @@
  "5224550157617469965": {
   "q": "Yakuniy davlat attestatsiyasida «2» (qoniqarsiz) baho olgan bitiruvchining qayta topshirish jarayoni asosiy attestatsiya",
   "correct": 3
+ },
+ "5224550157617469966": {
+  "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumlaridagi malaka oshirish kurslarini qaysi tashkilot tashkil et",
+  "correct": 0
  }
 }
