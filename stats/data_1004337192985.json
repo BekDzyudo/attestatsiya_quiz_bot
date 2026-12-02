@@ -1,5 +1,5 @@
 {
- "offset": 33228291,
+ "offset": 33228292,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4571,6 +4571,10 @@
   },
   "5224414659989215013": {
    "q": "PF-190-sonli Farmonga koʻra, infratuzilmani rivojlantirish yoʻnalishida Agentlik qanday asosiy vazifalarni bajaradi?",
+   "correct": 1
+  },
+  "5224414659989215015": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar kasbiy taʼlim tizimini isloh qilish boʻyicha nechta asosiy maqsadli koʻrsat",
    "correct": 1
   }
  },
@@ -64530,7 +64534,8 @@
   "5222322658728744578:1250674189": 2,
   "5224414659989214966:301905367": 1,
   "5222322658728744575:1250674189": 3,
-  "5222322658728744572:1250674189": 2
+  "5222322658728744572:1250674189": 2,
+  "5224414659989214970:301905367": 0
  },
  "users": {
   "672629750": {
