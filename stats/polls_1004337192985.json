@@ -2818,5 +2818,9 @@
  "5224414659989214957": {
   "q": "Yakuniy davlat attestatsiyasida bitiruvchi «2» (qoniqarsiz) baho olgan taqdirda, u shu oʻquv yilida tegishli imtihonni n",
   "correct": 1
+ },
+ "5224414659989214958": {
+  "q": "Yakuniy davlat attestatsiyasi boʻyicha apellyatsiya komissiyasi tarkibiga qanday shaxslar kiritilmaydi?",
+  "correct": 3
  }
 }
