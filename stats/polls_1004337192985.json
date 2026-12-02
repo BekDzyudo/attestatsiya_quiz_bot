@@ -2906,5 +2906,15 @@
  "5224414659989215036": {
   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirishning bir haftalik auditoriya oʻquv yuklamasinin",
   "correct": 3
+ },
+ "5224414659989215038": {
+  "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, malaka oshirishning bir haftalik auditoriya oʻquv yuklamasinin",
+  "correct": 3,
+  "mid": 1674
+ },
+ "5224414659989215039": {
+  "q": "Kasbiy taʼlim tashkilotining oʻquv dasturlarini toʻliq tugatgan, lekin attestatsiyada qatnashmagan bitiruvchilar komissi",
+  "correct": 0,
+  "mid": 1675
  }
 }
