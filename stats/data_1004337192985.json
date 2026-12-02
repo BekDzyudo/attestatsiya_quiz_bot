@@ -4564,6 +4564,10 @@
   "5224414659989215003": {
    "q": "Yakuniy davlat attestatsiyasi boʻyicha tuzilgan hisobotlar va materiallar kasbiy taʼlim tashkiloti arxivida necha yil da",
    "correct": 2
+  },
+  "5224414659989215010": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Oʻzbekiston Respublikasida taʼlim turlari soni va roʻyxatdagi birinchi taʼlim turi ",
+   "correct": 0
   }
  },
  "answers": {
