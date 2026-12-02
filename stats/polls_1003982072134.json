@@ -2926,5 +2926,9 @@
  "5224550157617470099": {
   "q": "Yakuniy davlat attestatsiyasi boʻyicha tuzilgan hisobotlar va materiallar kasbiy taʼlim tashkiloti arxivida necha yil da",
   "correct": 1
+ },
+ "5224550157617470102": {
+  "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kredit har bir milliard soʻm mablagʻ uchun kamida necha nafar oʻquvchini jalb etis",
+  "correct": 0
  }
 }
