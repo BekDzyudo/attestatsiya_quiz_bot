@@ -7854,28 +7854,23 @@
   },
   "5224550157617470216": {
    "q": "Qattiq disk (ing. HDD – hard disk drive) ning asosiy vazifasi nimadan iborat?",
-   "correct": 0,
-   "mid": 2472
+   "correct": 0
   },
   "5224550157617470223": {
    "q": "PQ-316-sonli Qarorga koʻra, oʻquvchining umumiy mehnat stajini hisoblashda qanday davr inobatga olinadi?",
-   "correct": 3,
-   "mid": 2473
+   "correct": 3
   },
   "5224550157617470234": {
    "q": "PF-190-sonli Farmonga koʻra, Kasbiy taʼlimni rivojlantirish jamgʻarmasi mablagʻlari asosan nimaga sarflanadi?",
-   "correct": 3,
-   "mid": 2474
+   "correct": 3
   },
   "5224550157617470240": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, kredit-modul tizimida 1 kredit necha soatlik oʻquv yuklamasiga",
-   "correct": 3,
-   "mid": 2475
+   "correct": 3
   },
   "5224550157617470264": {
    "q": "PF-190-sonli Farmonga koʻra, davlat organlari va tashkilotlari kasbga oʻqitish buyurtmalarini qayerga joylashtirish huqu",
-   "correct": 1,
-   "mid": 2476
+   "correct": 1
   }
  },
  "answers": {
@@ -19060,7 +19055,23 @@
   "5224550157617470120:1805166872": 1,
   "5224550157617470124:1805166872": 3,
   "5224550157617470125:1805166872": 1,
-  "5224550157617470134:1805166872": 0
+  "5224550157617470134:1805166872": 0,
+  "5224550157617470139:1805166872": 2,
+  "5224550157617470149:1805166872": 2,
+  "5224550157617470164:1805166872": 0,
+  "5224550157617470171:1805166872": 3,
+  "5224550157617470174:1805166872": 1,
+  "5224550157617470179:1805166872": 3,
+  "5224550157617470182:1805166872": 0,
+  "5224550157617470185:1805166872": 1,
+  "5224550157617470196:1805166872": 3,
+  "5224550157617470211:1805166872": 1,
+  "5224550157617470213:1805166872": 1,
+  "5224550157617470216:1805166872": 0,
+  "5224550157617470223:1805166872": 2,
+  "5224550157617470234:1805166872": 3,
+  "5224550157617470240:1805166872": 1,
+  "5224550157617470264:1805166872": 2
  },
  "users": {
   "1007925524": {
