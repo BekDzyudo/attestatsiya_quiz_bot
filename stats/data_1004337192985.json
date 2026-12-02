@@ -4632,6 +4632,11 @@
   "5224414659989215050": {
    "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari mutaxassislarni qanday asosda jalb qiladi?",
    "correct": 0
+  },
+  "5224414659989215051": {
+   "q": "PQ-316-sonli Qarorga koʻra, texnikum umumtaʼlim fani oʻqituvchilari ish haqi fondiga nisbatan necha foiz miqdorida ragʻb",
+   "correct": 0,
+   "mid": 1681
   }
  },
  "answers": {
