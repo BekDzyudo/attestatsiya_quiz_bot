@@ -4680,6 +4680,11 @@
   "5224414659989215112": {
    "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari taʼlim xizmatlari narxini nimaga asoslanib belgilaydi?",
    "correct": 3
+  },
+  "5224414659989215115": {
+   "q": "PF-190-sonli Farmonga koʻra, diplom (malaka sertifikati)ga ega xodimlarni ishga qabul qilish tizimi qaysi klassifikator ",
+   "correct": 2,
+   "mid": 1693
   }
  },
  "answers": {
