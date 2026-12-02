@@ -4708,6 +4708,11 @@
   "5224414659989215138": {
    "q": "PQ-316-sonli Qarorga koʻra, qaror ijrosini nazorat qilish boʻyicha Hisob palatasi qaysi organ bilan birgalikda ish olib ",
    "correct": 2
+  },
+  "5224414659989215142": {
+   "q": "Yakuniy davlat attestatsiyasida oʻrta va oʻrta maxsus kasbiy taʼlim boʻyicha davlat imtihoni qaysi fanlardan test shakli",
+   "correct": 3,
+   "mid": 1702
   }
  },
  "answers": {
