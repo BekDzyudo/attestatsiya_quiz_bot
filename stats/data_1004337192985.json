@@ -4640,6 +4640,11 @@
   "5224414659989215053": {
    "q": "PF-190-sonli Farmon qaysi sohaga oid?",
    "correct": 2
+  },
+  "5224414659989215055": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Oʻzbekiston Respublikasi Vazirlar Mahkamasi taʼlim sohasida quyidagi vakolatlardan q",
+   "correct": 0,
+   "mid": 1683
   }
  },
  "answers": {
