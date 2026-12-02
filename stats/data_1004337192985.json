@@ -1,5 +1,5 @@
 {
- "offset": 33224790,
+ "offset": 33224792,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4467,6 +4467,10 @@
   },
   "5222322658728744591": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim tashkilotining rasmiy veb-saytidagi axborotning ishonchliligi uchun kim shax",
+   "correct": 0
+  },
+  "5222322658728744598": {
+   "q": "PQ-316-sonli Qarorga koʻra, kasbiy taʼlim tizimini isloh qilishning asosiy maqsadli koʻrsatkichlari qaysi yilga qadar be",
    "correct": 0
   }
  },
@@ -62529,7 +62533,8 @@
   "5211019709259979128:1250674189": 1,
   "5211019709259979132:1250674189": 3,
   "5222322658728744581:125126380": 0,
-  "5211019709259979142:1250674189": 0
+  "5211019709259979142:1250674189": 0,
+  "5211019709259979154:1250674189": 1
  },
  "users": {
   "672629750": {
