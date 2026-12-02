@@ -1,5 +1,5 @@
 {
- "offset": 33225171,
+ "offset": 33225173,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4475,6 +4475,10 @@
   },
   "5222322658728744607": {
    "q": "PQ-316-sonli Qarorga koʻra, maxsus fan oʻqituvchilarining malaka oshirish rejasini kim tasdiqlaydi?",
+   "correct": 0
+  },
+  "5222322658728744613": {
+   "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumlari boshqa texnikumlar uchun nima vazifasini bajaradi?",
    "correct": 0
   }
  },
@@ -62744,7 +62748,8 @@
   "5222322658728744607:386634593": 0,
   "5211020980570297986:1007925524": 3,
   "5211020980570297988:1007925524": 0,
-  "5190855744043358946:6828417325": 0
+  "5190855744043358946:6828417325": 0,
+  "5211020980570297989:1007925524": 1
  },
  "users": {
   "672629750": {
