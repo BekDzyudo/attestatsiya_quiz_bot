@@ -4740,6 +4740,11 @@
   "5226666459802901807": {
    "q": "PF-190-sonli Farmonda nechta ilova bor?",
    "correct": 1
+  },
+  "5226666459802901809": {
+   "q": "PQ-316-sonli Qarorga koʻra, «yoʻl xaritasi» qaysi yillar uchun ishlab chiqilgan?",
+   "correct": 0,
+   "mid": 1714
   }
  },
  "answers": {
