@@ -1,5 +1,5 @@
 {
- "offset": 33234014,
+ "offset": 33234016,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4800,6 +4800,11 @@
   "5226666459802901855": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, professional taʼlim egallanadigan kasb va mutaxassislik boʻyicha qanday darajalarni ",
    "correct": 1
+  },
+  "5226666459802901864": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, falsafa doktori (PhD) ilmiy darajasiga daʼvogar izlanuvchilar uchun ishlab chiqarish",
+   "correct": 1,
+   "mid": 1747
   }
  },
  "answers": {
@@ -68106,7 +68111,8 @@
   "5220070858915059683:796085987": 3,
   "5203945082079680012:1917336550": 3,
   "5226666459802901836:672629750": 1,
-  "5220070858915059684:796085987": 2
+  "5220070858915059684:796085987": 2,
+  "5226666459802901838:672629750": 1
  },
  "users": {
   "672629750": {

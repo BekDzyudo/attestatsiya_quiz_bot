@@ -7981,6 +7981,11 @@
    "q": "Elektron pochta (email) xizmatining asosiy maqsadi nima?",
    "correct": 3,
    "mid": 2498
+  },
+  "5226801957431156167": {
+   "q": "Yakuniy davlat attestatsiyasida koʻrgazmali-amaliy imtihon natijalari boʻyicha komissiya tomonidan qanday hujjat rasmiyl",
+   "correct": 2,
+   "mid": 2499
   }
  },
  "answers": {
