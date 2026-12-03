@@ -1,4 +1,4 @@
-# Quiz statistikasi (2026-12-03 20:50, Toshkent)
+# Quiz statistikasi (2026-12-03 21:00, Toshkent)
 
 Hisobga olingan quizlar: 2036, ishtirokchilar: 13
 
@@ -9,7 +9,7 @@ Hisobga olingan quizlar: 2036, ishtirokchilar: 13
 | 3 | Shohbek Jalilov (@bekdzyudo) | 992 | 199 | 1191 | 83% |
 | 4 | O'ktambek Umbarov (@uktambek_umbarov) | 969 | 246 | 1215 | 80% |
 | 5 | Doniyor Abdujalilov (@doniyorjonabdujalilov) | 911 | 373 | 1284 | 71% |
-| 6 | MK | 740 | 698 | 1438 | 51% |
+| 6 | MK | 743 | 699 | 1442 | 52% |
 | 7 | Bobirbek (@siddiqovbobirbek) | 563 | 283 | 846 | 67% |
 | 8 | Defcomp (@Defcomputec) | 527 | 287 | 814 | 65% |
 | 9 | Dilmurodov Karamat (@Karamat_1992) | 152 | 148 | 300 | 51% |
@@ -17,5 +17,3 @@ Hisobga olingan quizlar: 2036, ishtirokchilar: 13
 | 11 | Elyor Dusnazarov (@elyordusnazarov) | 93 | 105 | 198 | 47% |
 | 12 | С.Илхом (@saydiganiyev_ilhom) | 65 | 164 | 229 | 28% |
 | 13 | Jamol | 1 | 0 | 1 | 100% |
-
-Guruh a'zolari (bot bilan): 13. Javob bergan: 13. Javob bermagan: taxminan 0.
