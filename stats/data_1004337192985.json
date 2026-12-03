@@ -1,5 +1,5 @@
 {
- "offset": 33232156,
+ "offset": 33232163,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4744,6 +4744,11 @@
   "5226666459802901809": {
    "q": "PQ-316-sonli Qarorga koʻra, «yoʻl xaritasi» qaysi yillar uchun ishlab chiqilgan?",
    "correct": 0
+  },
+  "5226666459802901810": {
+   "q": "Yakuniy davlat attestatsiyasida test topshiriqlarini kim tomonidan ishlab chiqiladi?",
+   "correct": 1,
+   "mid": 1715
   }
  },
  "answers": {
@@ -66958,7 +66963,11 @@
   "5222322658728744480:796085987": 1,
   "5220070858915059707:796085987": 1,
   "5224414659989215096:1484885038": 0,
-  "5224414659989215098:1484885038": 3
+  "5224414659989215098:1484885038": 3,
+  "5226666459802901807:814421550": 1,
+  "5188603944229672161:8777883998": 0,
+  "5226666459802901809:814421550": 0,
+  "5224414659989215103:1484885038": 2
  },
  "users": {
   "672629750": {
