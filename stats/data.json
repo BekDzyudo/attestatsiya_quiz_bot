@@ -8146,6 +8146,11 @@
    "q": "PF-190-sonli Farmon qaysi sohaga oid?",
    "correct": 3,
    "mid": 2534
+  },
+  "5229053757244841579": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Taʼlim tashkilotini boshqarishni quyidagilardan qaysilari amalga oshiradi?",
+   "correct": 1,
+   "mid": 2535
   }
  },
  "answers": {
