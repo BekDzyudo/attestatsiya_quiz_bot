@@ -4896,6 +4896,11 @@
   "5226666459802901932": {
    "q": "PQ-316-sonli Qarorga koʻra, oʻquvchining umumiy mehnat stajini hisoblashda qanday davr inobatga olinadi?",
    "correct": 0
+  },
+  "5226666459802901934": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Nodavlat taʼlim tashkilotlari taʼlim faoliyati bilan shugʻullanishga qaysi vaqtdan ",
+   "correct": 2,
+   "mid": 1787
   }
  },
  "answers": {
