@@ -3206,5 +3206,10 @@
   "q": "PF-190-sonli Farmonga koʻra, buyurtma boʻyicha toʻlangan mablagʻlar davlat texnikumlarining qaysi hisob raqamiga oʻtkazi",
   "correct": 3,
   "mid": 1761
+ },
+ "5226666459802901902": {
+  "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, quyidagilardan qaysi biri taʼlim tashkilotlarining xalqaro hamkorlik shakllari sifat",
+  "correct": 1,
+  "mid": 1762
  }
 }
