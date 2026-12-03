@@ -5040,6 +5040,11 @@
   "5228918259616587774": {
    "q": "Yakuniy davlat attestatsiyasi komissiyasining asosiy vazifalari nimadan iborat?",
    "correct": 0
+  },
+  "5228918259616587784": {
+   "q": "PF-190-sonli Farmonga koʻra, kasbiy taʼlimda «hayot davomida oʻqish» tamoyili qaysi yoʻnalish doirasida tatbiq etiladi?",
+   "correct": 1,
+   "mid": 1847
   }
  },
  "answers": {
