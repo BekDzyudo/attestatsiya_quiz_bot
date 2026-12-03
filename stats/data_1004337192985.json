@@ -1,5 +1,5 @@
 {
- "offset": 33237936,
+ "offset": 33237938,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4960,6 +4960,11 @@
   "5228918259616587703": {
    "q": "Taʼlim toʻgʻrisidagi Qonunning 6-moddasiga koʻra, taʼlim tizimining ajralmas ikki xususiyati qanday ifodalangan?",
    "correct": 2
+  },
+  "5228918259616587706": {
+   "q": "PF-190-sonli Farmonga koʻra, kasbiy taʼlim va kasbga oʻqitish tizimida davlat-xususiy sheriklikni rivojlantirish qaysi y",
+   "correct": 0,
+   "mid": 1813
   }
  },
  "answers": {
@@ -70527,7 +70532,8 @@
   "5224414659989215027:814421550": 3,
   "5228918259616587703:2057764615": 2,
   "5228918259616587703:1864535284": 2,
-  "5226666459802901987:1864535284": 2
+  "5226666459802901987:1864535284": 2,
+  "5226666459802901983:640024586": 0
  },
  "users": {
   "672629750": {
