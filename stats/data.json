@@ -8072,6 +8072,11 @@
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Quyidagilardan qaysi biri «Taʼlim sohasidagi asosiy prinsiplar» jumlasiga kirmaydi?",
    "correct": 0,
    "mid": 2519
+  },
+  "5226801957431156264": {
+   "q": "Zoom qanday dastur hisoblanadi?",
+   "correct": 1,
+   "mid": 2520
   }
  },
  "answers": {

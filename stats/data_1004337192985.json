@@ -1,5 +1,5 @@
 {
- "offset": 33236095,
+ "offset": 33236097,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4884,6 +4884,11 @@
   "5226666459802901923": {
    "q": "PQ-316-sonli Qarorga koʻra, 2026/2027 oʻquv yilidan boshlab texnikum direktoriga menejerlik sertifikati asosida lavozim ",
    "correct": 2
+  },
+  "5226666459802901924": {
+   "q": "PF-190-sonli Farmonga koʻra, Kasbiy taʼlimni rivojlantirish jamgʻarmasi mablagʻlari asosan nimaga sarflanadi?",
+   "correct": 1,
+   "mid": 1784
   }
  },
  "answers": {
@@ -69375,7 +69380,8 @@
   "5226666459802901809:242915445": 0,
   "5226666459802901807:242915445": 1,
   "5226666459802901806:242915445": 1,
-  "5226666459802901804:242915445": 3
+  "5226666459802901804:242915445": 3,
+  "5226666459802901803:242915445": 1
  },
  "users": {
   "672629750": {
