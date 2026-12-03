@@ -1,5 +1,5 @@
 {
- "offset": 33231711,
+ "offset": 33231716,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4720,6 +4720,11 @@
   "5226666459802901801": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Oʻrta maxsus professional taʼlim qayerda amalga oshiriladi va uning minimal davomiyl",
    "correct": 0
+  },
+  "5226666459802901802": {
+   "q": "PQ-316-sonli Qarorga koʻra, umumiy oʻrta maʼlumotga ega boʻlgan talabgorlar orasidan qabul qilingan oʻquvchilar qanday a",
+   "correct": 2,
+   "mid": 1705
   }
  },
  "answers": {
@@ -66659,7 +66664,10 @@
   "5224414659989215121:233963624": 2,
   "5224414659989215125:233963624": 0,
   "5224414659989215128:233963624": 2,
-  "5224414659989215131:233963624": 0
+  "5224414659989215131:233963624": 0,
+  "5224414659989215134:233963624": 3,
+  "5224414659989215138:233963624": 2,
+  "5224414659989215103:1612104094": 2
  },
  "users": {
   "672629750": {
