@@ -3319,5 +3319,10 @@
   "q": "PQ-316-sonli Qarorga koʻra, 2026/2027 oʻquv yilidan boshlab texnikum direktoriga menejerlik sertifikati asosida lavozim ",
   "correct": 0,
   "mid": 2527
+ },
+ "5226801957431156290": {
+  "q": "Kasbiy taʼlim tashkilotining oʻquv dasturlarini toʻliq tugatgan, lekin attestatsiyada qatnashmagan bitiruvchilar komissi",
+  "correct": 1,
+  "mid": 2528
  }
 }
