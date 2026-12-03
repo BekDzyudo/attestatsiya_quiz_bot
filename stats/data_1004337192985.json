@@ -1,5 +1,5 @@
 {
- "offset": 33237891,
+ "offset": 33237893,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4956,6 +4956,11 @@
   "5226666459802901987": {
    "q": "Yakuniy davlat attestatsiyasi komissiyasining ishida qatnashgan korxona (tashkilot) aʼzolarining asosiy ish joyidagi ish",
    "correct": 2
+  },
+  "5228918259616587703": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunning 6-moddasiga koʻra, taʼlim tizimining ajralmas ikki xususiyati qanday ifodalangan?",
+   "correct": 2,
+   "mid": 1812
   }
  },
  "answers": {
@@ -70494,7 +70499,8 @@
   "5226666459802901984:2057764615": 0,
   "5226666459802901987:2057764615": 2,
   "5226666459802901987:814421550": 2,
-  "5226666459802901895:814421550": 3
+  "5226666459802901895:814421550": 3,
+  "5226666459802901951:1475464952": 1
  },
  "users": {
   "672629750": {
