@@ -3214,5 +3214,10 @@
   "q": "PQ-316 sonli Qarorga koʻra, texnikumlar umumtaʼlim fanlari oʻqituvchilarining malakasi qayerda oshiriladi?",
   "correct": 1,
   "mid": 2506
+ },
+ "5226801957431156191": {
+  "q": "PQ-316-sonli Qarorga koʻra, ragʻbatlantirish toʻlovining necha foizi rahbar va xodimlarni moddiy ragʻbatlantirishga yoʻn",
+  "correct": 0,
+  "mid": 2507
  }
 }
