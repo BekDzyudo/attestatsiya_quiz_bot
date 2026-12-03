@@ -8130,8 +8130,7 @@
   },
   "5226801957431156303": {
    "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari mutaxassislarni qanday asosda jalb qiladi?",
-   "correct": 1,
-   "mid": 2531
+   "correct": 1
   },
   "5226801957431156304": {
    "q": "PQ-316-sonli Qarorga koʻra, 9-sinf bitiruvchilarining kasbiy taʼlim bilan qamrovini necha foizga etkazish maqsad qilinga",
@@ -19376,7 +19375,8 @@
   "5226801957431156191:1805166872": 1,
   "5226801957431156193:1805166872": 3,
   "5226801957431156200:1805166872": 3,
-  "5226801957431156204:1805166872": 0
+  "5226801957431156204:1805166872": 0,
+  "5226801957431156303:409412968": 3
  },
  "users": {
   "1007925524": {
