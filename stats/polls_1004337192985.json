@@ -3406,5 +3406,10 @@
   "q": "Yakuniy davlat attestatsiyasi komissiyasining tarkibi kamida necha nafardan iborat boʻladi?",
   "correct": 3,
   "mid": 1829
+ },
+ "5228918259616587746": {
+  "q": "PQ-316-sonli Qarorga koʻra, reytingda eng yuqori oʻrinni egallagan texnikumlar har biri bazaviy hisoblash miqdorining ne",
+  "correct": 0,
+  "mid": 1830
  }
 }

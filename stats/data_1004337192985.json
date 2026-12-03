@@ -1,5 +1,5 @@
 {
- "offset": 33238924,
+ "offset": 33238931,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5004,6 +5004,11 @@
   "5228918259616587743": {
    "q": "Yakuniy davlat attestatsiyasi komissiyasining tarkibi kamida necha nafardan iborat boʻladi?",
    "correct": 3
+  },
+  "5228918259616587746": {
+   "q": "PQ-316-sonli Qarorga koʻra, reytingda eng yuqori oʻrinni egallagan texnikumlar har biri bazaviy hisoblash miqdorining ne",
+   "correct": 0,
+   "mid": 1830
   }
  },
  "answers": {
@@ -71089,7 +71094,11 @@
   "5215249835434711983:411898036": 1,
   "5228918259616587739:2057764615": 3,
   "5222322658728744638:796085987": 1,
-  "5215249835434711974:411898036": 1
+  "5215249835434711974:411898036": 1,
+  "5228918259616587740:2057764615": 1,
+  "5215249835434711969:411898036": 3,
+  "5228918259616587741:2057764615": 0,
+  "5224414659989214956:796085987": 0
  },
  "users": {
   "672629750": {
