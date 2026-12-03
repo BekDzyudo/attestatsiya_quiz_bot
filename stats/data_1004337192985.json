@@ -1,5 +1,5 @@
 {
- "offset": 33238112,
+ "offset": 33238113,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4968,6 +4968,11 @@
   "5228918259616587717": {
    "q": "Yakuniy davlat attestatsiyasidan imtiyozli diplom olish uchun oʻquvchining yakuniy baholarining kamida necha foizi «5» (",
    "correct": 1
+  },
+  "5228918259616587722": {
+   "q": "PF-190-sonli Farmon yoshlarda qanday xususiyatlarni shakllantirishni maqsad qiladi?",
+   "correct": 0,
+   "mid": 1821
   }
  },
  "answers": {
@@ -70641,7 +70646,8 @@
   "5226666459802901909:155464216": 1,
   "5226666459802901911:155464216": 1,
   "5226666459802901912:155464216": 1,
-  "5226666459802901914:155464216": 0
+  "5226666459802901914:155464216": 0,
+  "5226666459802901987:236301709": 2
  },
  "users": {
   "672629750": {
