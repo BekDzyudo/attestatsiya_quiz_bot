@@ -8151,6 +8151,11 @@
   "5229053757244841582": {
    "q": "PQ-316-sonli Qarorga koʻra, 7-sinfdan boshlab oʻquvchilarning kasbiy qiziqishi kimlar bilan birgalikda aniqlanadi?",
    "correct": 2
+  },
+  "5229053757244841588": {
+   "q": "PF-190-sonli Farmonda nechta ilova bor?",
+   "correct": 0,
+   "mid": 2537
   }
  },
  "answers": {
