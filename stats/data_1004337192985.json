@@ -4824,6 +4824,11 @@
   "5226666459802901879": {
    "q": "PQ-316 sonli Qarorga koʻra, ishlab chiqarish taʼlimi ustalarining malakasi qayerda oshiriladi?",
    "correct": 2
+  },
+  "5226666459802901886": {
+   "q": "PQ-316-sonli Qarorga koʻra, davlat xaridlarida texnikum ishlab chiqargan mahsulotlarga nisbatan necha foiz miqdorida pre",
+   "correct": 1,
+   "mid": 1757
   }
  },
  "answers": {
