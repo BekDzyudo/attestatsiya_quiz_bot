@@ -4796,6 +4796,11 @@
   "5226666459802901854": {
    "q": "PF-190-sonli Farmonga koʻra, 2026 yildan boshlab har yili Kasbiy taʼlimni rivojlantirish jamgʻarmasiga respublika byudje",
    "correct": 0
+  },
+  "5226666459802901855": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, professional taʼlim egallanadigan kasb va mutaxassislik boʻyicha qanday darajalarni ",
+   "correct": 1,
+   "mid": 1744
   }
  },
  "answers": {

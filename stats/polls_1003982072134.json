@@ -3169,5 +3169,10 @@
   "q": "Yakuniy davlat attestatsiyasida test topshiriqlari toʻgʻri bajarilganligining necha foizidan past koʻrsatkichi uchun «2»",
   "correct": 1,
   "mid": 2497
+ },
+ "5226801957431156165": {
+  "q": "Elektron pochta (email) xizmatining asosiy maqsadi nima?",
+  "correct": 3,
+  "mid": 2498
  }
 }
