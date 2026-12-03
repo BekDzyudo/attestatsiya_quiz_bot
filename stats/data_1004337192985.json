@@ -1,5 +1,5 @@
 {
- "offset": 33233083,
+ "offset": 33233085,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4772,6 +4772,11 @@
   "5226666459802901836": {
    "q": "PQ-316-sonli Qarorga koʻra, 7—9-sinf oʻquvchilarining kasbiy qiziqishlari va iqtidorlari aniqlanadigan dastur nomi?",
    "correct": 1
+  },
+  "5226666459802901838": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, ikki akademik oʻquv soati davomiyligi uzluksiz necha daqiqani ",
+   "correct": 1,
+   "mid": 1722
   }
  },
  "answers": {
@@ -67527,7 +67532,8 @@
   "5220070858915059663:8633103894": 1,
   "5226666459802901836:1484885038": 1,
   "5220070858915059669:8633103894": 1,
-  "5190855744043359098:8777883998": 0
+  "5190855744043359098:8777883998": 0,
+  "5220070858915059676:8633103894": 1
  },
  "users": {
   "672629750": {
