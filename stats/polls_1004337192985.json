@@ -3286,5 +3286,10 @@
   "q": "Yakuniy davlat attestatsiyasida test topshiriqlari bajarilgandan soʻng javoblarni javoblar varaqasiga koʻchirish uchun n",
   "correct": 2,
   "mid": 1791
+ },
+ "5226666459802901946": {
+  "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, kredit-modul tizimida 1 kredit necha soatlik oʻquv yuklamasiga",
+  "correct": 0,
+  "mid": 1792
  }
 }
