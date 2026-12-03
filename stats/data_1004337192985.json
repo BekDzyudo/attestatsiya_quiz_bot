@@ -1,5 +1,5 @@
 {
- "offset": 33239741,
+ "offset": 33239747,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5028,6 +5028,11 @@
   "5228918259616587759": {
    "q": "PF-190-sonli Farmoniga koʻra, kasbiy taʼlim tizimini muvofiqlashtirish yoʻnalishida Agentlik birinchi vazifa sifatida ni",
    "correct": 3
+  },
+  "5228918259616587765": {
+   "q": "PF-190-sonli Farmonga koʻra, kasbiy taʼlim faoliyatini davlat taʼlim standartlari asosida tashkil qilgan texnikumlar va ",
+   "correct": 2,
+   "mid": 1840
   }
  },
  "answers": {
@@ -71575,7 +71580,10 @@
   "5228918259616587759:262746859": 3,
   "5228918259616587734:249850940": 0,
   "5226666459802901924:289268182": 1,
-  "5228918259616587738:249850940": 2
+  "5228918259616587738:249850940": 2,
+  "5228918259616587739:249850940": 3,
+  "5226666459802901923:289268182": 2,
+  "5228918259616587740:249850940": 1
  },
  "users": {
   "672629750": {
