@@ -1,5 +1,5 @@
 {
- "offset": 33238487,
+ "offset": 33238489,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4988,6 +4988,11 @@
   "5228918259616587738": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, «muqobil malaka oshirish» qanday taʼriflangan?",
    "correct": 2
+  },
+  "5228918259616587739": {
+   "q": "PF-190-son Farmonga koʻra, Kambagʻallikni qisqartirish va bandlik vazirligi hamda Migratsiya agentligi buyurtmalari boʻy",
+   "correct": 3,
+   "mid": 1826
   }
  },
  "answers": {
@@ -70851,7 +70856,8 @@
   "5190855744043358741:8898458793": 1,
   "5228918259616587706:951585221": 0,
   "5228918259616587717:951585221": 1,
-  "5190855744043358739:8898458793": 1
+  "5190855744043358739:8898458793": 1,
+  "5190855744043358737:8898458793": 2
  },
  "users": {
   "672629750": {

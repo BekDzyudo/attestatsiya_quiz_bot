@@ -8191,6 +8191,11 @@
   "5229053757244841707": {
    "q": "Yakuniy davlat attestatsiyasi boʻyicha har yili 1 yanvarga qadar kasbiy taʼlim tashkiloti tomonidan qanday hujjat imzola",
    "correct": 1
+  },
+  "5229053757244841710": {
+   "q": "MS Excel dasturida qaysi element jadvalni tartibga solish uchun ishlatiladi?",
+   "correct": 0,
+   "mid": 2546
   }
  },
  "answers": {
