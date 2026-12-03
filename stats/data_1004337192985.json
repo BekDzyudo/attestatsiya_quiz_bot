@@ -4925,6 +4925,11 @@
    "q": "PQ-316-sonli Qarorga koʻra, milliy reytingda eng yuqori oʻrinni egallagan nechta texnikum ragʻbatlantiriladi?",
    "correct": 3,
    "mid": 1797
+  },
+  "5226666459802901962": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar xalqaro va qoʻshma taʼlim dasturlari joriy etilgan texnikumlar sonini necht",
+   "correct": 1,
+   "mid": 1798
   }
  },
  "answers": {
