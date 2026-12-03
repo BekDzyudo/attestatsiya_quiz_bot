@@ -1,4 +1,4 @@
-# Quiz statistikasi (2026-12-03 18:50, Toshkent)
+# Quiz statistikasi (2026-12-03 19:00, Toshkent)
 
 Hisobga olingan quizlar: 2024, ishtirokchilar: 13
 
@@ -17,5 +17,3 @@ Hisobga olingan quizlar: 2024, ishtirokchilar: 13
 | 11 | Elyor Dusnazarov (@elyordusnazarov) | 93 | 105 | 198 | 47% |
 | 12 | С.Илхом (@saydiganiyev_ilhom) | 65 | 164 | 229 | 28% |
 | 13 | Jamol | 1 | 0 | 1 | 100% |
-
-Guruh a'zolari (bot bilan): 13. Javob bergan: 13. Javob bermagan: taxminan 0.
