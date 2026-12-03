@@ -1,5 +1,5 @@
 {
- "offset": 33233758,
+ "offset": 33233761,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4792,6 +4792,11 @@
   "5226666459802901852": {
    "q": "Yakuniy davlat attestatsiyasidagi koʻrgazmali-amaliy imtihon orqali bitiruvchining qanday xususiyati aniqlanadi?",
    "correct": 2
+  },
+  "5226666459802901854": {
+   "q": "PF-190-sonli Farmonga koʻra, 2026 yildan boshlab har yili Kasbiy taʼlimni rivojlantirish jamgʻarmasiga respublika byudje",
+   "correct": 0,
+   "mid": 1743
   }
  },
  "answers": {
@@ -67950,7 +67955,9 @@
   "5201693282265995142:1917336550": 0,
   "5226666459802901852:8509657328": 2,
   "5226666459802901852:8813373496": 2,
-  "5474572247005925861:8777883998": 2
+  "5474572247005925861:8777883998": 2,
+  "5201693282265995143:1917336550": 3,
+  "5474572247005925863:8777883998": 3
  },
  "users": {
   "672629750": {
