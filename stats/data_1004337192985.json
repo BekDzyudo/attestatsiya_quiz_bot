@@ -1,5 +1,5 @@
 {
- "offset": 33232972,
+ "offset": 33232976,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4768,6 +4768,11 @@
   "5226666459802901834": {
    "q": "VMsining 26.02.2021 yildagi 106-son qarorining toʻliq nomi qanday?",
    "correct": 3
+  },
+  "5226666459802901836": {
+   "q": "PQ-316-sonli Qarorga koʻra, 7—9-sinf oʻquvchilarining kasbiy qiziqishlari va iqtidorlari aniqlanadigan dastur nomi?",
+   "correct": 1,
+   "mid": 1721
   }
  },
  "answers": {
@@ -67458,7 +67463,9 @@
   "5220070858915059363:8633103894": 3,
   "5224414659989215131:48354397": 1,
   "5220070858915059368:8633103894": 2,
-  "5226666459802901834:536329044": 3
+  "5226666459802901834:536329044": 3,
+  "5190855744043359033:8777883998": 2,
+  "5224414659989215128:48354397": 2
  },
  "users": {
   "672629750": {
