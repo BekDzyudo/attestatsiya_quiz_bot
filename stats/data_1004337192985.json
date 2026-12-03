@@ -4736,6 +4736,11 @@
   "5226666459802901806": {
    "q": "Yakuniy davlat attestatsiyasida test topshiriqlari toʻgʻri bajarilganligining necha foizidan past koʻrsatkichi uchun «2»",
    "correct": 1
+  },
+  "5226666459802901807": {
+   "q": "PF-190-sonli Farmonda nechta ilova bor?",
+   "correct": 1,
+   "mid": 1713
   }
  },
  "answers": {
