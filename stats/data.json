@@ -8174,23 +8174,19 @@
   },
   "5229053757244841679": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, ikki akademik oʻquv soati davomiyligi uzluksiz necha daqiqani ",
-   "correct": 3,
-   "mid": 2541
+   "correct": 3
   },
   "5229053757244841688": {
    "q": "PQ-316-sonli Qarorga koʻra, 7—9-sinf oʻquvchilarining kasbiy qiziqishlari va iqtidorlari aniqlanadigan dastur nomi?",
-   "correct": 1,
-   "mid": 2542
+   "correct": 1
   },
   "5229053757244841693": {
    "q": "PQ-316-sonli Qarorga koʻra, 2026 yildan boshlab qaysi sana «Kasb va mehnat kuni» sifatida keng nishonlanadi?",
-   "correct": 1,
-   "mid": 2543
+   "correct": 1
   },
   "5229053757244841703": {
    "q": "Yakuniy davlat attestatsiyasidagi koʻrgazmali-amaliy imtihonlar shartlari va baholash mezonlarini kim ishlab chiqadi va ",
-   "correct": 0,
-   "mid": 2544
+   "correct": 0
   }
  },
  "answers": {
@@ -19459,7 +19455,16 @@
   "5229053757244841579:1805166872": 3,
   "5229053757244841582:1805166872": 3,
   "5206269874862562959:125126380": 3,
-  "5206269874862562966:125126380": 3
+  "5206269874862562966:125126380": 3,
+  "5206269874862562977:125126380": 3,
+  "5229053757244841588:1805166872": 0,
+  "5229053757244841591:1805166872": 2,
+  "5229053757244841608:1805166872": 2,
+  "5229053757244841632:1805166872": 3,
+  "5229053757244841679:1805166872": 0,
+  "5229053757244841688:1805166872": 1,
+  "5229053757244841693:1805166872": 1,
+  "5229053757244841703:1805166872": 2
  },
  "users": {
   "1007925524": {
