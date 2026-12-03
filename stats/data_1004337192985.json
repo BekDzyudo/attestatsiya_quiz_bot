@@ -4820,6 +4820,11 @@
   "5226666459802901877": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim oluvchilarning huquqlari jumlasiga KIRMAYDIGAN variant:",
    "correct": 3
+  },
+  "5226666459802901879": {
+   "q": "PQ-316 sonli Qarorga koʻra, ishlab chiqarish taʼlimi ustalarining malakasi qayerda oshiriladi?",
+   "correct": 2,
+   "mid": 1756
   }
  },
  "answers": {
