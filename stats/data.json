@@ -7994,28 +7994,23 @@
   },
   "5226801957431156175": {
    "q": "PF-190-son Farmonga koʻra, pedagog kadrlar salohiyatini oshirish yoʻnalishida Agentlik birinchi vazifa sifatida nimani b",
-   "correct": 3,
-   "mid": 2502
+   "correct": 3
   },
   "5226801957431156179": {
    "q": "PF-190-sonli Farmonga koʻra, xalqaro hamkorlikni mustahkamlash yoʻnalishida Agentlikning birinchi asosiy vazifasi nimada",
-   "correct": 2,
-   "mid": 2503
+   "correct": 2
   },
   "5226801957431156183": {
    "q": "PF-190-son Farmonga koʻra, Kambagʻallikni qisqartirish va bandlik vazirligi hamda Migratsiya agentligi buyurtmalari boʻy",
-   "correct": 2,
-   "mid": 2504
+   "correct": 2
   },
   "5226801957431156187": {
    "q": "PF-190-sonli Farmonga koʻra, hududiy tadbirkorlar kengashi tarkibiga kimlar kiritiladi?",
-   "correct": 0,
-   "mid": 2505
+   "correct": 0
   },
   "5226801957431156188": {
    "q": "PQ-316 sonli Qarorga koʻra, texnikumlar umumtaʼlim fanlari oʻqituvchilarining malakasi qayerda oshiriladi?",
-   "correct": 1,
-   "mid": 2506
+   "correct": 1
   }
  },
  "answers": {
@@ -19244,7 +19239,14 @@
   "5226801957431156159:1805166872": 1,
   "5226801957431156162:1805166872": 1,
   "5226801957431156165:1805166872": 3,
-  "5226801957431156167:1805166872": 0
+  "5226801957431156167:1805166872": 0,
+  "5226801957431156170:1805166872": 1,
+  "5226801957431156172:1805166872": 1,
+  "5226801957431156175:1805166872": 3,
+  "5226801957431156179:1805166872": 1,
+  "5226801957431156183:1805166872": 2,
+  "5226801957431156187:1805166872": 0,
+  "5226801957431156188:1805166872": 1
  },
  "users": {
   "1007925524": {
