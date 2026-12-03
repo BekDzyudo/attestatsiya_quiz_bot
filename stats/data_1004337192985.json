@@ -5036,6 +5036,11 @@
   "5228918259616587771": {
    "q": "Yakuniy davlat attestatsiyasining asosiy maqsadi nimadan iborat?",
    "correct": 1
+  },
+  "5228918259616587774": {
+   "q": "Yakuniy davlat attestatsiyasi komissiyasining asosiy vazifalari nimadan iborat?",
+   "correct": 0,
+   "mid": 1846
   }
  },
  "answers": {
