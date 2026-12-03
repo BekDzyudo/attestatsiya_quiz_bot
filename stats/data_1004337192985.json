@@ -4880,6 +4880,11 @@
   "5226666459802901922": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, umumiy oʻrta taʼlimning qaysi bosqichida va qaysi sinfdan soʻng professional tashxis",
    "correct": 1
+  },
+  "5226666459802901923": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2026/2027 oʻquv yilidan boshlab texnikum direktoriga menejerlik sertifikati asosida lavozim ",
+   "correct": 2,
+   "mid": 1781
   }
  },
  "answers": {
