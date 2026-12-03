@@ -1,5 +1,5 @@
 {
- "offset": 33239473,
+ "offset": 33239475,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5020,6 +5020,11 @@
   "5228918259616587750": {
    "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kreditning muddati qancha yil?",
    "correct": 0
+  },
+  "5228918259616587754": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Attestatsiya va kompleks davlat akkreditatsiyasi necha bosqichda va qanday nomlar b",
+   "correct": 1,
+   "mid": 1838
   }
  },
  "answers": {
@@ -71401,7 +71406,8 @@
   "5228918259616587739:989514053": 3,
   "5226666459802901980:1917336550": 1,
   "5228918259616587739:108193844": 3,
-  "5226666459802901918:233963624": 2
+  "5226666459802901918:233963624": 2,
+  "5228918259616587740:989514053": 1
  },
  "users": {
   "672629750": {
