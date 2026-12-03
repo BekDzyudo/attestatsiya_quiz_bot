@@ -3424,5 +3424,10 @@
   "q": "PF-190-son Farmonga koʻra, Davlat texnikumlari taʼlim xizmatlari narxini nimaga asoslanib belgilaydi?",
   "correct": 1,
   "mid": 2548
+ },
+ "5229053757244841718": {
+  "q": "MS Excelda berilgan B21: C24 diapazonda nechta katak mavjud?",
+  "correct": 2,
+  "mid": 2549
  }
 }
