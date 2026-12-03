@@ -3479,5 +3479,10 @@
   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim tashkilotining ustavida quyidagilardan qaysi biri KOʻRSATILMAYDI?",
   "correct": 2,
   "mid": 2559
+ },
+ "5229053757244841806": {
+  "q": "Yakuniy davlat attestatsiyasidagi koʻrgazmali-amaliy imtihon orqali bitiruvchining qanday xususiyati aniqlanadi?",
+  "correct": 0,
+  "mid": 2560
  }
 }
