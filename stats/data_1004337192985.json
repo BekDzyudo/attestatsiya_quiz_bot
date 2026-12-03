@@ -1,5 +1,5 @@
 {
- "offset": 33236386,
+ "offset": 33236388,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4892,6 +4892,11 @@
   "5226666459802901928": {
    "q": "PQ-316 Qaroriga koʻra, «Atrofimizdagi kasblar» dasturi qaysi yoshdan boshlab bolalarda kasblar haqida ilk tasavvurlar sh",
    "correct": 1
+  },
+  "5226666459802901932": {
+   "q": "PQ-316-sonli Qarorga koʻra, oʻquvchining umumiy mehnat stajini hisoblashda qanday davr inobatga olinadi?",
+   "correct": 0,
+   "mid": 1786
   }
  },
  "answers": {
@@ -69543,7 +69548,8 @@
   "5219753435062081628:1917336550": 0,
   "5219753435062081630:1917336550": 0,
   "5219753435062081635:1917336550": 1,
-  "5219753435062081642:1917336550": 1
+  "5219753435062081642:1917336550": 1,
+  "5219753435062081645:1917336550": 0
  },
  "users": {
   "672629750": {
