@@ -1,5 +1,5 @@
 {
- "offset": 33236239,
+ "offset": 33236241,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4888,6 +4888,11 @@
   "5226666459802901924": {
    "q": "PF-190-sonli Farmonga koʻra, Kasbiy taʼlimni rivojlantirish jamgʻarmasi mablagʻlari asosan nimaga sarflanadi?",
    "correct": 1
+  },
+  "5226666459802901928": {
+   "q": "PQ-316 Qaroriga koʻra, «Atrofimizdagi kasblar» dasturi qaysi yoshdan boshlab bolalarda kasblar haqida ilk tasavvurlar sh",
+   "correct": 1,
+   "mid": 1785
   }
  },
  "answers": {
@@ -69456,7 +69461,8 @@
   "5217501635248397246:1917336550": 1,
   "5217501635248397250:1917336550": 3,
   "5217501635248397252:1917336550": 3,
-  "5217501635248397253:1917336550": 1
+  "5217501635248397253:1917336550": 1,
+  "5219753435062081509:1917336550": 1
  },
  "users": {
   "672629750": {
