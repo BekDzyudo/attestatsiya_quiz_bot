@@ -3086,5 +3086,10 @@
   "q": "Yakuniy davlat attestatsiyasida test topshiriqlarini kim tomonidan ishlab chiqiladi?",
   "correct": 1,
   "mid": 1715
+ },
+ "5226666459802901817": {
+  "q": "Yakuniy davlat attestatsiyasida dual taʼlim shaklida taʼlim olgan bitiruvchilarning koʻrgazmali-amaliy imtihon jarayonla",
+  "correct": 3,
+  "mid": 1716
  }
 }
