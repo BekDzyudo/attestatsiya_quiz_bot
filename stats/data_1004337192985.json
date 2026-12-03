@@ -4928,6 +4928,16 @@
   "5226666459802901962": {
    "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar xalqaro va qoʻshma taʼlim dasturlari joriy etilgan texnikumlar sonini necht",
    "correct": 1
+  },
+  "5226666459802901968": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, mustaqil izlanuvchilik shakli tayanch doktorantura va doktoranturadan qaysi xususiya",
+   "correct": 1,
+   "mid": 1799
+  },
+  "5226666459802901969": {
+   "q": "PQ-316-sonli Qarorga koʻra, kasbiy taʼlim tizimidagi dual taʼlimning amaldagi ulushi necha foizga teng?",
+   "correct": 3,
+   "mid": 1800
   }
  },
  "answers": {
