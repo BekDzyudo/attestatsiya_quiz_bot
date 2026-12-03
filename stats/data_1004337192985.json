@@ -1,5 +1,5 @@
 {
- "offset": 33234920,
+ "offset": 33234922,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4840,6 +4840,11 @@
   "5226666459802901895": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, qayta tayyorlashning davomiyligi kamida qancha etib belgilanga",
    "correct": 3
+  },
+  "5226666459802901899": {
+   "q": "PF-190-sonli Farmonga koʻra, buyurtma boʻyicha toʻlangan mablagʻlar davlat texnikumlarining qaysi hisob raqamiga oʻtkazi",
+   "correct": 3,
+   "mid": 1761
   }
  },
  "answers": {
@@ -68632,7 +68637,8 @@
   "5220070858915059639:325871839": 2,
   "5226666459802901893:197935978": 3,
   "5226666459802901895:197935978": 3,
-  "5226666459802901879:1612104094": 3
+  "5226666459802901879:1612104094": 3,
+  "5220070858915059648:325871839": 2
  },
  "users": {
   "672629750": {
