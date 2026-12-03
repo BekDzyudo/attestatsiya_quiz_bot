@@ -1,5 +1,5 @@
 {
- "offset": 33238142,
+ "offset": 33238144,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4972,6 +4972,11 @@
   "5228918259616587722": {
    "q": "PF-190-sonli Farmon yoshlarda qanday xususiyatlarni shakllantirishni maqsad qiladi?",
    "correct": 0
+  },
+  "5228918259616587723": {
+   "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumlari faoliyatini moliyalashtirish va xodimlar ish haqi shartla",
+   "correct": 3,
+   "mid": 1822
   }
  },
  "answers": {
@@ -70662,7 +70667,8 @@
   "5228918259616587706:6564730738": 3,
   "5228918259616587717:6564730738": 1,
   "5228918259616587722:6564730738": 0,
-  "5226666459802901912:125126380": 1
+  "5226666459802901912:125126380": 1,
+  "5226666459802901914:125126380": 2
  },
  "users": {
   "672629750": {
