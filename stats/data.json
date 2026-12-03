@@ -8210,13 +8210,11 @@
   },
   "5229053757244841724": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra «kadrlarni qayta tayyorlash» va «malaka oshirish» tushunchalari oʻrtasidagi farqni to",
-   "correct": 0,
-   "mid": 2550
+   "correct": 0
   },
   "5229053757244841727": {
    "q": "\"Taʼlim toʻgʻrisidagi Qonunga koʻra, Rasmiy, norasmiy va informal taʼlimlar oʻrtasidagi farqni toʻgʻri ifodalagan varian",
-   "correct": 3,
-   "mid": 2551
+   "correct": 3
   }
  },
  "answers": {
@@ -19499,7 +19497,9 @@
   "5229053757244841710:1805166872": 0,
   "5229053757244841712:1805166872": 3,
   "5229053757244841713:1805166872": 1,
-  "5229053757244841718:1805166872": 1
+  "5229053757244841718:1805166872": 1,
+  "5229053757244841724:1805166872": 0,
+  "5229053757244841727:1805166872": 0
  },
  "users": {
   "1007925524": {
