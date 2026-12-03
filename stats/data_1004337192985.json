@@ -5012,6 +5012,11 @@
   "5228918259616587747": {
    "q": "PQ-316-sonli Qarorga koʻra, Oliy taʼlim, fan va innovatsiyalar vazirligi qaror ijrosini har yili qaysi sanaga qadar moni",
    "correct": 0
+  },
+  "5228918259616587749": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Quyidagilardan qaysi biri «Taʼlim sohasidagi asosiy prinsiplar» jumlasiga kirmaydi?",
+   "correct": 0,
+   "mid": 1836
   }
  },
  "answers": {
