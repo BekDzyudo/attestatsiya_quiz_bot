@@ -8052,6 +8052,11 @@
    "q": "Yakuniy davlat attestatsiyasida oʻrta va oʻrta maxsus kasbiy taʼlim boʻyicha davlat imtihoni qaysi fanlardan test shakli",
    "correct": 3,
    "mid": 2515
+  },
+  "5226801957431156227": {
+   "q": "Operativ xotira (RAM) qanday vazifani bajaradi?",
+   "correct": 0,
+   "mid": 2516
   }
  },
  "answers": {
