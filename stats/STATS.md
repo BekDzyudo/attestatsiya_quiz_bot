@@ -1,6 +1,6 @@
 # Quiz statistikasi (2026-12-03 20:00, Toshkent)
 
-Hisobga olingan quizlar: 2030, ishtirokchilar: 13
+Hisobga olingan quizlar: 2031, ishtirokchilar: 13
 
 | # | Ishtirokchi | To'g'ri | Noto'g'ri | Jami | Natija |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Hisobga olingan quizlar: 2030, ishtirokchilar: 13
 | 5 | Doniyor Abdujalilov (@doniyorjonabdujalilov) | 911 | 373 | 1284 | 71% |
 | 6 | MK | 735 | 694 | 1429 | 51% |
 | 7 | Bobirbek (@siddiqovbobirbek) | 563 | 283 | 846 | 67% |
-| 8 | Defcomp (@Defcomputec) | 526 | 286 | 812 | 65% |
+| 8 | Defcomp (@Defcomputec) | 527 | 286 | 813 | 65% |
 | 9 | Dilmurodov Karamat (@Karamat_1992) | 152 | 148 | 300 | 51% |
 | 10 | D.B. Tojiyev (@dextor_07) | 143 | 144 | 287 | 50% |
 | 11 | Elyor Dusnazarov (@elyordusnazarov) | 93 | 105 | 198 | 47% |

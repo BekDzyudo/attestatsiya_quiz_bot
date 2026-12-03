@@ -3399,5 +3399,10 @@
   "q": "PQ-316-sonli Qarorga koʻra, 2026 yildan boshlab qaysi sana «Kasb va mehnat kuni» sifatida keng nishonlanadi?",
   "correct": 1,
   "mid": 2543
+ },
+ "5229053757244841703": {
+  "q": "Yakuniy davlat attestatsiyasidagi koʻrgazmali-amaliy imtihonlar shartlari va baholash mezonlarini kim ishlab chiqadi va ",
+  "correct": 0,
+  "mid": 2544
  }
 }

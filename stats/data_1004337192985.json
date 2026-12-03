@@ -1,5 +1,5 @@
 {
- "offset": 33238232,
+ "offset": 33238235,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -4980,6 +4980,11 @@
   "5228918259616587726": {
    "q": "PQ-316-sonli Qarorga koʻra, dual taʼlim oʻquvchilariga har oylik stipendiya qanday miqdorda toʻlanadi?",
    "correct": 3
+  },
+  "5228918259616587734": {
+   "q": "PQ-316-sonli Qarorga koʻra, imtiyozli kreditning imtiyozli davri qancha yil?",
+   "correct": 0,
+   "mid": 1824
   }
  },
  "answers": {
@@ -70719,7 +70724,8 @@
   "5228918259616587723:6564730738": 3,
   "5228918259616587726:6564730738": 3,
   "5228918259616587717:1612104094": 0,
-  "5228918259616587726:125126380": 3
+  "5228918259616587726:125126380": 3,
+  "5228918259616587722:1612104094": 0
  },
  "users": {
   "672629750": {
