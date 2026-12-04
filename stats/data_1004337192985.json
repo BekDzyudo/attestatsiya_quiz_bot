@@ -5088,6 +5088,11 @@
   "5228784398370871503": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, attestatsiya komissiyasi necha kishidan iborat tarkibda tuzila",
    "correct": 2
+  },
+  "5228784398370871504": {
+   "q": "Yakuniy davlat attestatsiyasida «2» (qoniqarsiz) baho olgan bitiruvchining qayta topshirish jarayoni asosiy attestatsiya",
+   "correct": 0,
+   "mid": 1874
   }
  },
  "answers": {
