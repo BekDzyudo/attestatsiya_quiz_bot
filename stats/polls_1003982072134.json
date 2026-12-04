@@ -3514,5 +3514,10 @@
   "q": "Milliy axborot qidiruv tizimi nomi toʻgʻri berilgan qatorni belgilang?",
   "correct": 2,
   "mid": 2566
+ },
+ "5229214105553868635": {
+  "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, taʼlim tashkilotlari talabgorlarni va (yoki) ularning ota-onasini quyidagilardan qay",
+  "correct": 2,
+  "mid": 2567
  }
 }
