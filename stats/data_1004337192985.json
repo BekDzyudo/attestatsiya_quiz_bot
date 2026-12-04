@@ -5204,6 +5204,11 @@
   "5228784398370871671": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, taʼlim tashkilotlari talabgorlarni va (yoki) ularning ota-onasini quyidagilardan qay",
    "correct": 2
+  },
+  "5228784398370871677": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, professional taʼlim muassasalari boshqaruv va pedagog kadrlari",
+   "correct": 2,
+   "mid": 1923
   }
  },
  "answers": {
