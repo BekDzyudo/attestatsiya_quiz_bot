@@ -5104,6 +5104,11 @@
   "5228784398370871515": {
    "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Xorijiy davlatda olingan taʼlim toʻgʻrisidagi hujjat qaysi sanadan keyin olingan bo",
    "correct": 3
+  },
+  "5228784398370871519": {
+   "q": "PQ-316 sonli Qarorga koʻra, texnikumlar maxsus fan oʻqituvchilarining malakasi qayerda oshiriladi?",
+   "correct": 3,
+   "mid": 1882
   }
  },
  "answers": {
