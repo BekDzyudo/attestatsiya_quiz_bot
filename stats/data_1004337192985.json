@@ -1,5 +1,5 @@
 {
- "offset": 33241794,
+ "offset": 33241796,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5112,6 +5112,11 @@
   "5228784398370871522": {
    "q": "PQ-316-sonli Qarorga koʻra, har yili malaka oshirish jarayonida ishlab chiqarish taʼlimi ustalari, umumtaʼlim fanlari va",
    "correct": 1
+  },
+  "5228784398370871524": {
+   "q": "PQ-316-sonli Qarorga koʻra, 9-sinf bitiruvchilarining kasbiy taʼlim bilan amaldagi qamrov ulushi necha foizni tashkil qi",
+   "correct": 1,
+   "mid": 1888
   }
  },
  "answers": {
@@ -72897,7 +72902,8 @@
   "5226666459802901924:1484885038": 1,
   "5224414659989215042:1189950815": 0,
   "5226666459802901932:1484885038": 0,
-  "5228784398370871489:817651592": 2
+  "5228784398370871489:817651592": 2,
+  "5228784398370871519:6801874549": 3
  },
  "users": {
   "672629750": {
