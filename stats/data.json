@@ -8465,6 +8465,16 @@
    "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumlari binolarini qurish, rekonstruksiya qilish va taʼmirlash is",
    "correct": 0,
    "mid": 2601
+  },
+  "5229214105553868745": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, quyidagilardan qaysi biri taʼlim tashkilotlarining xalqaro hamkorlik shakllari sifat",
+   "correct": 0,
+   "mid": 2602
+  },
+  "5229214105553868746": {
+   "q": "Yakuniy davlat attestatsiyasi (YaDA) qayerlarda oʻtkazilishi mumkin?",
+   "correct": 0,
+   "mid": 2603
   }
  },
  "answers": {
