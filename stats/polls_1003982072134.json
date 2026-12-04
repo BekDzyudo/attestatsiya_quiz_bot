@@ -3614,5 +3614,10 @@
   "q": "Yakuniy davlat attestatsiyasini oʻtkazish jadvali attestatsiya boshlanishidan kamida necha kun oldin tasdiqlanadi?",
   "correct": 2,
   "mid": 2586
+ },
+ "5229214105553868675": {
+  "q": "Web brauzer nima vazifani bajaradi?",
+  "correct": 0,
+  "mid": 2587
  }
 }
