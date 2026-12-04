@@ -3596,5 +3596,10 @@
   "q": "PQ-316-sonli Qarorga koʻra, 2026 yil 1 yanvardan boshlab ishlab chiqarish taʼlimi ustasining bazaviy tarif stavkasi kimn",
   "correct": 2,
   "mid": 1900
+ },
+ "5228784398370871577": {
+  "q": "Kasbiy taʼlim tashkilotlaridagi yakuniy davlat attestatsiyasida boshlangʻich kasbiy taʼlim boʻyicha davlat imtihoni qays",
+  "correct": 1,
+  "mid": 1901
  }
 }
