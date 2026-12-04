@@ -1,5 +1,5 @@
 {
- "offset": 33243167,
+ "offset": 33243168,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5192,6 +5192,11 @@
   "5228784398370871654": {
    "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumida amaliy mashgʻulot oʻtaydigan boshqa texnikum oʻquvchilarin",
    "correct": 1
+  },
+  "5228784398370871659": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2026 yil 1 yanvardan boshlab Agentlikning hududiy boshqarmalari qaysi organga tenglashtirila",
+   "correct": 0,
+   "mid": 1912
   }
  },
  "answers": {
@@ -73833,7 +73838,8 @@
   "5228784398370871648:411898036": 3,
   "5228784398370871616:989514053": 3,
   "5228784398370871654:411898036": 1,
-  "5228784398370871648:814421550": 3
+  "5228784398370871648:814421550": 3,
+  "5228784398370871654:814421550": 1
  },
  "users": {
   "672629750": {
