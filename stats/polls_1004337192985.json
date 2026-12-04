@@ -3516,5 +3516,10 @@
   "q": "Yakuniy davlat attestatsiyasida «2» (qoniqarsiz) baho olgan bitiruvchining qayta topshirish jarayoni asosiy attestatsiya",
   "correct": 0,
   "mid": 1874
+ },
+ "5228784398370871510": {
+  "q": "PQ-316-sonli Qarorga koʻra, texnikumlarda bir nafar ishlab chiqarish taʼlimi ustasiga eng koʻpi bilan necha nafar oʻquvc",
+  "correct": 2,
+  "mid": 1875
  }
 }
