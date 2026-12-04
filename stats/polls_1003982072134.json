@@ -3669,5 +3669,10 @@
   "q": "PQ-316 sonli Qarorga koʻra, ishlab chiqarish taʼlimi ustalarining malakasi qayerda oshiriladi?",
   "correct": 0,
   "mid": 2597
+ },
+ "5229214105553868718": {
+  "q": "PF-190-sonli Farmoniga koʻra, kasbiy taʼlim tizimini muvofiqlashtirish yoʻnalishida Agentlik birinchi vazifa sifatida ni",
+  "correct": 2,
+  "mid": 2598
  }
 }
