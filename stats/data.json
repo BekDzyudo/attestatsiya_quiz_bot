@@ -8270,6 +8270,11 @@
    "q": "PQ-316-sonli Qarorga koʻra, «yoʻl xaritasi» qaysi yillar uchun ishlab chiqilgan?",
    "correct": 1,
    "mid": 2562
+  },
+  "5229214105553868622": {
+   "q": "PQ-316-sonli Qarorga koʻra, kasbiy taʼlim tizimidagi dual taʼlimning amaldagi ulushi necha foizga teng?",
+   "correct": 0,
+   "mid": 2563
   }
  },
  "answers": {
