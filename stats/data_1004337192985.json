@@ -5288,6 +5288,11 @@
   "5228784398370871834": {
    "q": "Yakuniy davlat attestatsiyasi (YaDA) qayerlarda oʻtkazilishi mumkin?",
    "correct": 1
+  },
+  "5231036198184555867": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2028 yildan boshlab kasbiy taʼlim dasturlari sifatini qaysi organ tanlov asosida oʻrganadi?",
+   "correct": 3,
+   "mid": 1955
   }
  },
  "answers": {
