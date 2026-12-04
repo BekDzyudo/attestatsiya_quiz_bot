@@ -1,5 +1,5 @@
 {
- "offset": 33242224,
+ "offset": 33242225,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5136,6 +5136,11 @@
   "5228784398370871541": {
    "q": "PQ-316-sonli Qarorga koʻra, texnikumlarda bir nafar ishlab chiqarish taʼlimi ustasiga toʻgʻri keladigan oʻquvchilar soni",
    "correct": 1
+  },
+  "5228784398370871544": {
+   "q": "PQ-316-sonli Qarorga koʻra, dual taʼlim stipendiyasini kim ajratadi?",
+   "correct": 2,
+   "mid": 1896
   }
  },
  "answers": {
@@ -73189,7 +73194,8 @@
   "5228784398370871515:1484885038": 3,
   "5228784398370871519:1484885038": 3,
   "5228784398370871522:1484885038": 1,
-  "5228784398370871524:1484885038": 1
+  "5228784398370871524:1484885038": 1,
+  "5228784398370871525:1484885038": 0
  },
  "users": {
   "672629750": {
