@@ -1,5 +1,5 @@
 {
- "offset": 33242600,
+ "offset": 33242601,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5168,6 +5168,11 @@
   "5228784398370871606": {
    "q": "PQ-316-sonli Qarorga koʻra, Hisob palatasi har yili qaysi sanaga qadar Prezident Administratsiyasiga axborot kiritib bor",
    "correct": 0
+  },
+  "5228784398370871616": {
+   "q": "PF-190-son Farmonga koʻra, «Vaucher» tizimi bilan qamrab olinmagan shaxslarni kasbga oʻqitish boʻyicha buyurtmalarni kim",
+   "correct": 3,
+   "mid": 1906
   }
  },
  "answers": {
@@ -73467,7 +73472,8 @@
   "5228784398370871572:1338396740": 2,
   "5228784398370871606:64221163": 0,
   "5228784398370871587:64221163": 1,
-  "5228784398370871587:1612104094": 1
+  "5228784398370871587:1612104094": 1,
+  "5228784398370871606:197935978": 0
  },
  "users": {
   "672629750": {
