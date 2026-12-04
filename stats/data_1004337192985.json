@@ -1,5 +1,5 @@
 {
- "offset": 33244509,
+ "offset": 33244511,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5248,6 +5248,11 @@
   "5228784398370871762": {
    "q": "PQ-316-sonli Qarorga koʻra, 2030 yilga qadar kasbiy sertifikatga ega ishlab chiqarish taʼlimi ustalari ulushi qancha foi",
    "correct": 1
+  },
+  "5228784398370871769": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, Oilada taʼlim olish qanday huquqiy asosda amalga oshiriladi?",
+   "correct": 0,
+   "mid": 1941
   }
  },
  "answers": {
@@ -74706,7 +74711,8 @@
   "5228784398370871762:249850940": 1,
   "5228784398370871762:951585221": 1,
   "5228784398370871519:6062520260": 0,
-  "5228784398370871654:951585221": 1
+  "5228784398370871654:951585221": 1,
+  "5228784398370871648:951585221": 3
  },
  "users": {
   "672629750": {
