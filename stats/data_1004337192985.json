@@ -1,5 +1,5 @@
 {
- "offset": 33244385,
+ "offset": 33244387,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5240,6 +5240,11 @@
   "5228784398370871733": {
    "q": "PQ-316-sonli Qarorga koʻra, ilgʻor kasbiy mahorat texnikumlari boshqa texnikumlar uchun nima vazifasini bajaradi?",
    "correct": 0
+  },
+  "5228784398370871737": {
+   "q": "PQ-316-sonli Qarorga koʻra, dual taʼlim dasturlarini tashkil etgan ish beruvchilarga beriladigan imtiyozli kreditning en",
+   "correct": 1,
+   "mid": 1936
   }
  },
  "answers": {
@@ -74622,7 +74627,8 @@
   "5226666459802901886:1189950815": 1,
   "5228784398370871727:64221163": 0,
   "5228784398370871733:64221163": 0,
-  "5226666459802901922:7242656295": 1
+  "5226666459802901922:7242656295": 1,
+  "5226666459802901923:7242656295": 2
  },
  "users": {
   "672629750": {
