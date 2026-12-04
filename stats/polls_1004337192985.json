@@ -3606,5 +3606,10 @@
   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Quyidagilardan qaysi biri taʼlim oluvchilarning majburiyatlari jumlasiga KIRMAYDI?",
   "correct": 1,
   "mid": 1902
+ },
+ "5228784398370871606": {
+  "q": "PQ-316-sonli Qarorga koʻra, Hisob palatasi har yili qaysi sanaga qadar Prezident Administratsiyasiga axborot kiritib bor",
+  "correct": 0,
+  "mid": 1905
  }
 }
