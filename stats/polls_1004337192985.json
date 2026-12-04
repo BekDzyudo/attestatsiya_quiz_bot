@@ -3601,5 +3601,10 @@
   "q": "Kasbiy taʼlim tashkilotlaridagi yakuniy davlat attestatsiyasida boshlangʻich kasbiy taʼlim boʻyicha davlat imtihoni qays",
   "correct": 1,
   "mid": 1901
+ },
+ "5228784398370871587": {
+  "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Quyidagilardan qaysi biri taʼlim oluvchilarning majburiyatlari jumlasiga KIRMAYDI?",
+  "correct": 1,
+  "mid": 1902
  }
 }
