@@ -1,5 +1,5 @@
 {
- "offset": 33243362,
+ "offset": 33243364,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5200,6 +5200,11 @@
   "5228784398370871665": {
    "q": "PF-190-son Farmonga koʻra, Kasbiy taʼlim agentligi tizimiga oʻtkazish orqali qayta tashkil etiladigan texnikumlarning um",
    "correct": 3
+  },
+  "5228784398370871671": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, taʼlim tashkilotlari talabgorlarni va (yoki) ularning ota-onasini quyidagilardan qay",
+   "correct": 2,
+   "mid": 1918
   }
  },
  "answers": {
@@ -73966,7 +73971,8 @@
   "5228784398370871499:386634593": 1,
   "5228784398370871637:1929682890": 0,
   "5474572247005926027:581653434": 0,
-  "5228784398370871497:386634593": 3
+  "5228784398370871497:386634593": 3,
+  "5228784398370871496:386634593": 1
  },
  "users": {
   "672629750": {
