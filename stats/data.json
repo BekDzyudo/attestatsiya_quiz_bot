@@ -8420,6 +8420,11 @@
    "q": "PF-190-son Farmonga koʻra, 2027 yil 1 yanvardan boshlab Namangan, Samarqand va Toshkent shaharlarida qaysi sohalar kasbl",
    "correct": 3,
    "mid": 2592
+  },
+  "5229214105553868706": {
+   "q": "PF-190-sonli Farmonga koʻra, kasbiy taʼlimda «hayot davomida oʻqish» tamoyili qaysi yoʻnalish doirasida tatbiq etiladi?",
+   "correct": 1,
+   "mid": 2593
   }
  },
  "answers": {
