@@ -8295,6 +8295,11 @@
    "q": "Taʼlim toʻgʻrisidagi Qonunga koʻra, taʼlim tashkilotlari talabgorlarni va (yoki) ularning ota-onasini quyidagilardan qay",
    "correct": 2,
    "mid": 2567
+  },
+  "5229214105553868639": {
+   "q": "PQ-316-sonli Qarorga koʻra, dual taʼlim stipendiyasini kim ajratadi?",
+   "correct": 1,
+   "mid": 2568
   }
  },
  "answers": {
