@@ -5128,6 +5128,11 @@
   "5228784398370871533": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, qayta tayyorlash oʻquv guruhlari qoidaga koʻra necha nafargach",
    "correct": 0
+  },
+  "5228784398370871538": {
+   "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, qayta tayyorlashda auditoriya mashgʻulotlarining eng koʻp hajm",
+   "correct": 3,
+   "mid": 1894
   }
  },
  "answers": {
