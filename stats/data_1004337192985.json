@@ -5100,6 +5100,11 @@
   "5228784398370871514": {
    "q": "PQ-316-sonli Qarorga koʻra, davlat organlariga texnikumlarni qaysi tadbirlarga jalb qilish taqiqlangan?",
    "correct": 1
+  },
+  "5228784398370871515": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Xorijiy davlatda olingan taʼlim toʻgʻrisidagi hujjat qaysi sanadan keyin olingan bo",
+   "correct": 3,
+   "mid": 1881
   }
  },
  "answers": {
