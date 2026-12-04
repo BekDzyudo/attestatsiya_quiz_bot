@@ -1,5 +1,5 @@
 {
- "offset": 33245146,
+ "offset": 33245152,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5284,6 +5284,11 @@
   "5228784398370871830": {
    "q": "PF-190-son Farmonga koʻra, pedagog kadrlar salohiyatini oshirish yoʻnalishida Agentlik birinchi vazifa sifatida nimani b",
    "correct": 3
+  },
+  "5228784398370871834": {
+   "q": "Yakuniy davlat attestatsiyasi (YaDA) qayerlarda oʻtkazilishi mumkin?",
+   "correct": 1,
+   "mid": 1954
   }
  },
  "answers": {
@@ -75123,7 +75128,10 @@
   "5219753435062081551:74505796": 1,
   "5219753435062081553:74505796": 1,
   "5219753435062081555:74505796": 0,
-  "5219753435062081567:74505796": 0
+  "5219753435062081567:74505796": 0,
+  "5219753435062081573:74505796": 2,
+  "5228784398370871830:108193844": 3,
+  "5219753435062081577:74505796": 2
  },
  "users": {
   "672629750": {
