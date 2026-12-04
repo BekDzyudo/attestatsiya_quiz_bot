@@ -1,5 +1,5 @@
 {
- "offset": 33241064,
+ "offset": 33241066,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5068,6 +5068,11 @@
   "5228784398370871496": {
    "q": "PF-190-son Farmonga koʻra, 2027 yil 1 yanvardan boshlab Mashgʻulotlar milliy klassifikatoridagi malaka darajasiga mos di",
    "correct": 1
+  },
+  "5228784398370871497": {
+   "q": "Taʼlim toʻgʻrisidagi Qonunga muvofiq Taʼlim tashkilotlari oʻz faoliyati tashqi baholashdan oʻtkazilishidan qancha vaqt o",
+   "correct": 3,
+   "mid": 1862
   }
  },
  "answers": {
@@ -72379,7 +72384,8 @@
   "5228918259616587739:188516795": 3,
   "5228918259616587738:536329044": 0,
   "5228918259616587738:188516795": 2,
-  "5228918259616587734:188516795": 0
+  "5228918259616587734:188516795": 0,
+  "5228918259616587726:188516795": 3
  },
  "users": {
   "672629750": {
