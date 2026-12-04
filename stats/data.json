@@ -8365,6 +8365,11 @@
    "q": "Yakuniy davlat attestatsiyasida Oʻzbekiston tarixi fanidan davlat imtihoni qaysi guruhlarda oʻtkaziladi?",
    "correct": 2,
    "mid": 2581
+  },
+  "5229214105553868664": {
+   "q": "MS Excelda berilgan A2;C12 diapazonda nechta katak mavjud?",
+   "correct": 0,
+   "mid": 2582
   }
  },
  "answers": {

@@ -1,5 +1,5 @@
 {
- "offset": 33242118,
+ "offset": 33242125,
  "polls": {
   "5470169922707397248": {
    "q": "PQ-316-sonli Qarorga koʻra, Kasbiy taʼlimni rivojlantirish institutida direktorning taʼlim mazmunini taʼminlash boʻyicha",
@@ -5132,6 +5132,10 @@
   "5228784398370871538": {
    "q": "VMsining 106-son qarori bilan tasdiqlangan Nizomga koʻra, qayta tayyorlashda auditoriya mashgʻulotlarining eng koʻp hajm",
    "correct": 3
+  },
+  "5228784398370871541": {
+   "q": "PQ-316-sonli Qarorga koʻra, texnikumlarda bir nafar ishlab chiqarish taʼlimi ustasiga toʻgʻri keladigan oʻquvchilar soni",
+   "correct": 1
   }
  },
  "answers": {
@@ -73122,7 +73126,11 @@
   "5228918259616587703:1484885038": 2,
   "5228784398370871533:1190120358": 0,
   "5228918259616587706:1484885038": 0,
-  "5228784398370871538:1190120358": 0
+  "5228784398370871538:1190120358": 0,
+  "5228918259616587717:1484885038": 1,
+  "5228784398370871522:236301709": 1,
+  "5228784398370871541:1190120358": 1,
+  "5228784398370871538:64221163": 0
  },
  "users": {
   "672629750": {
