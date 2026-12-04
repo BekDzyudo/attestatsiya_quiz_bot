@@ -3546,5 +3546,10 @@
   "q": "PQ-316-sonli Qarorga koʻra, 9-sinf bitiruvchilarining kasbiy taʼlim bilan amaldagi qamrov ulushi necha foizni tashkil qi",
   "correct": 1,
   "mid": 1888
+ },
+ "5228784398370871525": {
+  "q": "PQ-316-sonli Qarorga koʻra, «Kasbiy mahorat milliy tanlovi» oʻtkaziladigan kasblar soni nechta?",
+  "correct": 0,
+  "mid": 1889
  }
 }
