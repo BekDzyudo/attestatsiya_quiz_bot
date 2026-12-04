@@ -5120,6 +5120,11 @@
   "5228784398370871525": {
    "q": "PQ-316-sonli Qarorga koʻra, «Kasbiy mahorat milliy tanlovi» oʻtkaziladigan kasblar soni nechta?",
    "correct": 0
+  },
+  "5228784398370871529": {
+   "q": "PQ-316-sonli Qarorga koʻra, 2026 yildan boshlab qaysi sana «Kasb va mehnat kuni» sifatida keng nishonlanadi?",
+   "correct": 1,
+   "mid": 1890
   }
  },
  "answers": {
