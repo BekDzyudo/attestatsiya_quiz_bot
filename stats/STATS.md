@@ -1,4 +1,4 @@
-# Quiz statistikasi (2026-12-08 14:20, Toshkent)
+# Quiz statistikasi (2026-12-08 14:30, Toshkent)
 
 Hisobga olingan quizlar: 2111, ishtirokchilar: 13
 
@@ -18,4 +18,4 @@ Hisobga olingan quizlar: 2111, ishtirokchilar: 13
 | 12 | С.Илхом (@saydiganiyev_ilhom) | 65 | 164 | 229 | 28% |
 | 13 | Jamol | 1 | 0 | 1 | 100% |
 
-Guruh a'zolari (bot bilan): 13. Javob bergan: 13. Javob bermagan: taxminan 0.
+Guruh a'zolari (bot bilan): 12. Javob bergan: 13. Javob bermagan: taxminan 0.
