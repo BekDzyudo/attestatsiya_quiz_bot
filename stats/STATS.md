@@ -1,4 +1,4 @@
-# Quiz statistikasi (2027-01-01 16:50, Toshkent)
+# Quiz statistikasi (2027-01-01 17:00, Toshkent)
 
 Hisobga olingan quizlar: 2111, ishtirokchilar: 13
 
